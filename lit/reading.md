@@ -48,6 +48,27 @@ space with a randomised trial behind it.
   grant pages now appear under the new name.
 - Worth noticing: the grants are almost entirely **governance and state capacity** —
   staffing pollution control boards, truck emissions studies. Not one physical moonshot.
+- **[Air Quality Fund](https://coefficientgiving.org/funds/air-quality/)** — the fund page
+  today: **50+ grants, $40M+ given**, led by Santosh Harish, mostly South Asia. Four lines
+  of work: research and data (e.g. rural monitoring), technical assistance to governments,
+  specific sources (brick kilns in Bangladesh, crop burning in Punjab), and field-building.
+  The [2021 cause report](https://coefficientgiving.org/research/south-asian-air-quality/)
+  now lives here too.
+- **★ [On air pollution, we need to get the scientific plumbing right](https://indianexpress.com/article/technology/air-pollution-india-explained-pm25-solutions-tech-interview-10654248/)** —
+  Harish to the Indian Express, Apr 2026. The best tour of what the money actually bought:
+  IIT Kanpur's **~1,400 low-cost sensors** across rural UP and Bihar ("at least 10 times
+  more than what existed earlier"); CSTEP and IIT Bombay's reduced-complexity source models
+  (West Bengal's PCB already uses one); ICCT's roadside remote sensing, which found some
+  vehicles emitting **nearly 10×** assumed limits and led the Supreme Court to order a
+  pilot; a Stanford/icddr,b zigzag-kiln operations programme in Bangladesh. His line: the
+  opportunity is "using what already exists far more effectively".
+- **[Cool things our grantees accomplished in 2025](https://coefficientgiving.org/research/cool-things-our-global-health-wellbeing-grantees-accomplished-in-2025/)** —
+  the EPIC Air Quality Data Gaps Fund's small monitoring grants preceded new law or action
+  plans in Ghana, the Gambia and Nigeria; bridge funding kept CEEW's air team going after
+  USAID froze.
+- **[80,000 Hours #170: Santosh Harish](https://forum.effectivealtruism.org/posts/txgQDuTiijnNtB7vm/170-how-air-pollution-is-responsible-for-12-of-global-deaths)** —
+  long-form version of the funder's worldview, including how India's foreign-funding rules
+  limit what grants are possible.
 
 ## 4. The physics — why the air sits still
 
@@ -102,6 +123,16 @@ space with a randomised trial behind it.
 - **[Cloud seeding is not a proven solution for air pollution](https://india.mongabay.com/2025/11/cloud-seeding-not-a-proven-solution-for-air-pollution/)** —
   Mongabay, Nov 2025. The autopsy on Delhi's ₹3.21 crore trial. Ghude's estimate: going from
   "very poor" to "moderate" would need rain almost every other day.
+- **[Measuring the impact of the Dispersed Sources Program on local air quality](https://a-pag.org/wp-content/uploads/2024/10/IIT-Delhi_Impact-Assessment-Study.pdf)** —
+  IIT Delhi (Sagnik Dey) for A-PAG, Oct 2024, funded by Open Philanthropy. Road dust and
+  garbage fixes in three Delhi hotspots, Jul 2023–Mar 2024: 35 calibrated low-cost sensors,
+  each event compared 5 days before vs after against the nearest CAAQMS (≤2 km). Paving
+  roads, fixing potholes and footpaths cut local PM2.5 by a median **26.6% (Jahangirpuri),
+  15.7% (Rohini), 15.3% (Karol Bagh)** across 65 long-term fixes. One of very few
+  measured effects for road dust, an effect size that reorders our ranking. Read with care:
+  the effect is hyperlocal (sensors 3–8 m from the fix), single events range from −117%
+  to +78%, several annexe rows repeat identical inputs, and the grantee is evaluating
+  its own programme.
 - **[Smog towers ineffective; 40,000 needed](https://www.downtoearth.org.in/pollution/smog-towers-ineffective-at-least-40-000-needed-in-delhi-to-combat-toxic-air-dpcc-tells-ngt-92841)** —
   DPCC to the NGT.
 
@@ -118,6 +149,29 @@ Read this before trusting any Indian AQI number, including ours.
   census towns have one.
 - **[Comprehensive Monitoring of Air Pollution Hotspots Using Sparse Sensor Networks](https://arxiv.org/pdf/2410.04309)** —
   the low-cost-sensor answer to the coverage problem. Sudarshan is on this line of work too.
+- **[The hidden burden of rural air pollution](https://india.mongabay.com/2026/07/the-hidden-burden-of-rural-air-pollution/)** —
+  Himanshu Praveen, Mongabay-India, 17 Jul 2026. Reports IIT Kanpur's AMRIT network
+  (Coefficient Giving-funded): **538 sensor nodes, one in every block of Bihar's 38
+  districts**, published in ES&T Nov 2025. Rural Bihar breaks the national PM2.5 standard
+  on **nearly 90% of days**; winter levels in Muzaffarpur and Gopalganj routinely reach
+  **210 µg/m³**. The state has 35 regulatory stations for ~127 million people. The fight
+  worth reading: Bihar's PCB chairman calls the sensors "only about 60% accurate", and
+  Tripathi answers that calibration, not hardware cost, is what makes data trustworthy.
+  Rural sources named: biomass cooking (fuel stacking even with Ujjwala connections),
+  stubble, brick kilns, dust. Rural air is not cleaner; the airshed is shared with UP.
+
+## 9. Governance and money — who is accountable
+
+- **[Air quality management is a governance problem, not just an environmental one](https://citizenmatters.in/air-quality-management-is-a-governance-problem-not-just-an-environmental-one/)** —
+  Anand Iyer and Samriddhi (Janaagraha), Citizen Matters, 2 Mar 2026. Follows the NCAP
+  money: **₹20,130 crore** allocated FY21–FY26 to 130 non-attainment cities, ₹13,415 crore
+  released by Sep 2025, only **₹9,929 crore utilised**; 30 of the 130 cities have no
+  continuous monitor; only about a third of the 48 million-plus cities have their
+  emission inventory and source apportionment. Janaagraha found no correlation between
+  XV Finance Commission funds spent and air quality improvement. Four gaps: no single
+  body with authority, no credible city data tied to sources, thin ULB capacity, no state
+  plan for sources beyond city limits. Fix proposed: city Clean Air Cells with ring-fenced
+  funds. Figures trace to the [CPCB NCAP monitoring committee note, 29 Aug 2025](https://prana.cpcb.gov.in/ncapDashboard/download_public_portal_file/Monitoring_Committee_Meeting-29th_August_2025_1758609505105813.pdf).
 
 ## Sources we use
 
