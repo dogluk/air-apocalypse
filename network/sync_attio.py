@@ -136,6 +136,8 @@ def main():
               a.find("companies", {"name": {"$eq": e["name"]}})
         if hit:
             rid = hit[0]["id"]["record_id"]; stats["matched"] += 1
+            print(f"  matched company {e['name']} -> {rid} | domains "
+                  f"{[x.get('domain') for x in hit[0]['values'].get('domains', [])]}")
         else:
             vals = {"name": e["name"], "description": e["does"]}
             if d: vals["domains"] = [d]
@@ -151,10 +153,21 @@ def main():
     for e in [x for x in entries if x["kind"] == "person"]:
         c = contacts.get(e["id"], {})
         email = (c.get("email") or "").strip()
-        hit = (a.find("people", {"email_addresses": {"email_address": {"$eq": email}}}) if email else []) or \
-              a.find("people", {"name": {"full_name": {"$eq": e["name"]}}})
+        if c.get("attio") == "new":          # contacts file: a namesake is in Attio; never match by name
+            hit = []
+        else:
+            hit = a.find("people", {"email_addresses": {"email_address": {"$eq": email}}}) if email else []
+            if not hit:
+                named = a.find("people", {"name": {"full_name": {"$eq": e["name"]}}})
+                emails = lambda r: {x.get("email_address", "").lower() for x in r["values"].get("email_addresses", [])}
+                # a same-name record that already holds other addresses, none ours, is someone else
+                hit = [r for r in named if not (email and emails(r) and email.lower() not in emails(r))]
         if hit:
             rec = hit[0]; rid = rec["id"]["record_id"]; stats["matched"] += 1
+            v = rec["values"]
+            print(f"  matched {e['name']} -> {rid} | title {[x.get('value') for x in v.get('job_title', [])]} | "
+                  f"emails {[x.get('email_address') for x in v.get('email_addresses', [])]} | by {'email' if email else 'name'}"
+                  + (" | SEVERAL with this name" if len(hit) > 1 else ""))
             if email and not rec["values"].get("email_addresses"):
                 a.change("PATCH", f"/objects/people/records/{rid}", {"data": {"values": {"email_addresses": [email]}}},
                          f"add email to existing {e['name']}"); stats["email_added"] += 1

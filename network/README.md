@@ -29,6 +29,8 @@ python network/sync_attio.py --write --contacts docs/private/network-contacts.to
 ```
 
 `docs/private/network-contacts.toml` (git-ignored) holds published work emails keyed by entry id, each
-with the page it was published on. The sync adds an email only to people who have none in Attio, never
+with the page it was published on. People are matched in Attio by email, then by exact name; a same-name
+record that holds other addresses is treated as someone else, and `attio = "new"` under an id forces a
+new record when a namesake is already there. The dry run prints every match; read them before `--write`. The sync adds an email only to people who have none in Attio, never
 edits records that already exist, and never resets an entry's stage, so outreach kept in Attio survives
 every sync.
