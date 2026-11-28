@@ -13,6 +13,7 @@ figures from `site/figures.py`.
 | `/assets/` (fonts, images, film) | `site/static/assets/` |
 | `/cities/`, `/cities/<slug>/` | `cities/index.html`, `cities/<slug>/index.html` (`python -m citypage.build --all`) |
 | `/open-work/` | `docs/open-work.md`, rendered by `site/open_work_page.py` on every build |
+| `/network/` | `network/network.toml`, checked and rendered by `site/network_page.py` on every build |
 | `/data/` | `health/out/site/` (`python health/scripts/export_site_data.py`) |
 
 ```

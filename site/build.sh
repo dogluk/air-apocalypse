@@ -4,6 +4,7 @@
 #   /start.txt        site/src/start.txt
 #   /assets/          site/static/assets/ (fonts, images, film) and site/src/airhealth.css
 #   /open-work/       rendered from docs/open-work.md by site/open_work_page.py
+#   /network/         rendered from network/network.toml by site/network_page.py
 #   /cities/...       cities/index.html and cities/<slug>/index.html (generated pages)
 #   /data/...         health/out/site/ (health/scripts/export_site_data.py), when present
 # Nothing here needs the model to have been run: site/data/air.json and site/src/fig/ are committed
@@ -23,4 +24,5 @@ for p in "$ROOT"/cities/*/index.html; do
 done
 if [ -d "$ROOT/health/out/site" ]; then mkdir -p "$D/data"; cp -R "$ROOT/health/out/site/." "$D/data/"; fi
 python3 "$ROOT/site/open_work_page.py" "$ROOT" "$D"   # /open-work/ from docs/open-work.md, every build
+python3 "$ROOT/site/network_page.py" "$ROOT" "$D"     # /network/ from network/network.toml (fails on a bad entry)
 echo "built $D: $(find "$D" -type f | wc -l | tr -d ' ') files"
