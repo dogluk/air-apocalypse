@@ -229,6 +229,51 @@ south Delhi. It says nothing about whether the space is crowded.
   bears directly on [`gaps.md`](gaps.md) G3: the instruments exist at Delhi airport, but as
   aviation and research assets, not open data.
 
+### A4b. Open satellites this project does not use yet (added 2026-11-29)
+
+What is used today: CPCB's ground stations directly, and MODIS and VIIRS only at second hand
+(the exposure maps are built on their aerosol retrievals; the Diwali fire counts are MODIS).
+Nothing below is in the model. [S] here means the paper's abstract or the agency's page was
+seen in a search result, not opened.
+
+**Imaging spectrometers** (EnMAP 30 m, PRISMA 30 m, EMIT 60 m on the space station; the same
+kind of instrument as Pixxel's). They do not map PM2.5. What they have been shown to do is
+measure single large chimneys:
+
+- **NOx per power plant.** EnMAP sees NO₂ and CO₂ plumes from individual plants
+  ([Borger et al. 2025](https://doi.org/10.1088/1748-9326/adc0b1)). EMIT, on 154 clear passes
+  over 16 US and Saudi plants, matched in-stack monitors with near-zero bias and 47% precision,
+  and found a plume in 46% of US scenes
+  ([preprint, May 2026](https://essopenarchive.org/doi/pdf/10.22541/essoar.15003716/v1)). [S]
+- **Particulates per stack.** PRISMA retrieved the particle mass leaving a coal plant, a steel
+  plant and a gas flare: 840 ± 155 to 1,348 ± 570 g/s, with a soot share
+  ([Calassou et al. 2024](https://amt.copernicus.org/articles/17/57/2024/)). Three scenes, none
+  Indian. [S]
+- **Free and coarser:** Landsat and Sentinel-2 can do NOx for the largest plants, down to about
+  500 kg/h over bright ground ([Varon et al. 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11228473/)). [S]
+- **Crop residue** is on EnMAP's own list of uses; no Indian study of residue left or burned was
+  looked for.
+- Limits: narrow scenes (30 km; EMIT 80 km), taken on request or as the orbit allows, clear sky
+  only, and one snapshot per pass.
+
+Why it could matter here: India's in-stack monitor data is not public, and the table in B3 found
+nobody verifying industrial emissions from outside. Plant-by-plant NOx from EMIT and EnMAP scenes
+already in the archive, set beside the inventory, would be an independent check on the coal and
+industry measures. That is an experiment, not an input.
+
+**Gas and aerosol mappers.**
+
+- **TROPOMI** (daily, kilometres): SO₂ and NO₂ from large plants and smelters. The natural check
+  on any claim about scrubbers.
+- **GEMS** (hourly, geostationary): its field of regard is 5°S–45°N, **75°E–145°E**
+  ([NIER](https://nesc.nier.go.kr/en/html/cntnts/72/satellite/payload.do)), so Mumbai, Ahmedabad and
+  Punjab west of Ludhiana fall outside it. It reaches India only in its westernmost scan, about
+  09:15 to 13:15 local time ([Varchand et al. 2025](https://doi.org/10.18520/cs/v128/i1/104-107)),
+  which misses the late-afternoon stubble fires. Products include aerosol optical depth and an
+  estimated surface PM2.5; free, with a key or an application. [S]
+- **OpenAQ:** this project reads CPCB's stations directly, at 15 minutes, so OpenAQ adds nothing
+  for India except other countries' monitors.
+
 ### A5. Regulatory standing of low-cost sensor data
 
 Effectively none, and CPCB has been actively cautious.
