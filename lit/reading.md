@@ -43,6 +43,8 @@ space with a randomised trial behind it.
   Open Philanthropy's pre-launch report. Judged the space able to absorb **$25M/yr at
   competitive cost-effectiveness against ~$7M/yr of total philanthropic spending.** Read it
   for the reasoning, and note the worry about crowding out other funders.
+  Its open questions, and where each stands five years on (old-vehicle bans and the
+  evidence that particulates kill, in detail): [`openphil-questions.md`](openphil-questions.md).
 - Programme launched Jan 2022 under Santosh Harish; scope widened in Oct 2023 to lead,
   alcohol and suicide. Open Philanthropy was **renamed Coefficient Giving in Nov 2025**, so
   grant pages now appear under the new name.
