@@ -41,7 +41,10 @@ generated from the repo. Design: [`specs/2026-11-27-bengaluru-page-design.md`](s
 
 1. **An open source-receptor table.** The stubble and coal tables are stand-ins (the stubble one
    is about 14 times smaller than Lan et al. 2022's national figure), so every regional measure
-   is understated. District-level receiving changes from a published model would fix it.
+   is understated. District-level receiving changes from a published model would fix it. The
+   first candidate is PAVITRA's open runs for the Indo-Gangetic Plain (CC BY 4.0,
+   [doi 10.5281/zenodo.22755331](https://doi.org/10.5281/zenodo.22755331); annual averages, 2019
+   emissions), read about in [`lit/reading.md`](../lit/reading.md) §5 and not yet used.
 2. **Full costs for the top city measures.** The waste-burning ban and construction-dust controls
    rank on enforcement-only costs (`partial_cost`).
 3. **Widen measures to more cities** where a per-city count can be read at source (leads in

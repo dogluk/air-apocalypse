@@ -67,8 +67,10 @@ machine): open items with stable ids (OW-001 onward; a closed item keeps its
 id and is never reused), each with what to find, where to read it, the file it
 lands in and the check that proves it. Claim one by id. The questions behind them, in the order they move the ranking:
 
-  a. Where smoke goes. India has no open source-receptor table (emissions in
-     one district to PM2.5 in another). The stand-in for crop burning is about
+  a. Where smoke goes. India has no open national source-receptor table
+     (emissions in one district to PM2.5 in another). PAVITRA's district and
+     sector runs for the Indo-Gangetic Plain are open (CC BY 4.0, doi
+     10.5281/zenodo.22755331) and not yet used. The stand-in for crop burning is about
      14 times smaller than Lan et al. 2022's national figure, so every regional
      measure is understated. A published district-level result, read at source,
      replaces health/data/receptor_stubble.csv.

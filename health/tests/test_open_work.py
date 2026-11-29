@@ -36,7 +36,7 @@ def repo(tmp_path):
 
 
 def item(id="OW-001", **kw):
-    base = dict(id=id, title="T", kind="desk lookup", size="one sitting", weakness="S",
+    base = dict(id=id, title="T", kind="desk lookup", adds="source", size="one sitting", weakness="S",
                 question="What?", read_at="somewhere", lands_in=["docs/note.md"],
                 lands_field="a field", check="a test", affects=["measure:m_air"],
                 origin=["test"])
@@ -70,6 +70,7 @@ def test_missing_landing_file_is_refused(repo):
 def test_bad_fields_are_refused(repo):
     assert ow.validate([item(id="OW-1")], repo)
     assert ow.validate([item(kind="chat")], repo)
+    assert ow.validate([item(adds="vibes")], repo)
     assert ow.validate([item(size="a week")], repo)
     assert ow.validate([item(weakness="vibes")], repo)
     assert ow.validate([item(question="")], repo)
@@ -220,7 +221,7 @@ def test_done_items_leave_the_list_but_keep_their_ids(repo):
 
 def test_main_writes_both_files_and_refuses_a_bad_registry(repo, tmp_path):
     reg = tmp_path / "reg.toml"
-    reg.write_text('[[item]]\nid = "OW-001"\ntitle = "T"\nkind = "desk lookup"\nsize = "one sitting"\n'
+    reg.write_text('[[item]]\nid = "OW-001"\ntitle = "T"\nkind = "desk lookup"\nadds = "source"\nsize = "one sitting"\n'
                    'weakness = "S"\nquestion = "What?"\nread_at = "x"\nlands_in = ["docs/note.md"]\n'
                    'lands_field = "f"\ncheck = "c"\naffects = ["measure:m_air"]\norigin = ["t"]\n')
     sf = tmp_path / "sens.json"
@@ -238,7 +239,7 @@ def test_main_writes_both_files_and_refuses_a_bad_registry(repo, tmp_path):
 
 def test_a_missing_sensitivity_path_falls_back_and_says_so(repo, tmp_path):
     reg = tmp_path / "reg.toml"
-    reg.write_text('[[item]]\nid = "OW-001"\ntitle = "T"\nkind = "desk lookup"\nsize = "one sitting"\n'
+    reg.write_text('[[item]]\nid = "OW-001"\ntitle = "T"\nkind = "desk lookup"\nadds = "source"\nsize = "one sitting"\n'
                    'weakness = "S"\nquestion = "What?"\nread_at = "x"\nlands_in = ["docs/note.md"]\n'
                    'lands_field = "f"\ncheck = "c"\naffects = []\norigin = ["t"]\n')
     out = tmp_path / "out"
@@ -301,7 +302,7 @@ def test_generated_docs_match_the_registry():
     assert set(re.findall(r"^### (OW-\d{3})", md.read_text(), re.M)) == open_ids
     by_id = {i["id"]: i for i in real_items()}
     for e in data["items"]:
-        for field in ("title", "kind", "size", "question", "read_at", "lands_in", "lands_field",
+        for field in ("title", "kind", "adds", "size", "question", "read_at", "lands_in", "lands_field",
                       "check", "affects"):
             assert e[field] == by_id[e["id"]][field]
 

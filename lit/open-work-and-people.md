@@ -17,6 +17,13 @@ LinkedIn posts and news stories that quote X posts. So the people below were fou
 their long-form writing, and the "threads" section is mostly not threads. Anyone who argues
 about Indian air *only* on X is missing from this file.
 
+**Correction, 2026-11-29.** Points 3 and the "no public national inventory" line below were
+written before PAVITRA was opened. IIT Bombay's India build of InMAP is on GitHub (GPL-3.0,
+beta terms on its data), its district and sector runs for the Indo-Gangetic Plain are on
+Zenodo under CC BY 4.0, and the SMoG-COALESCE 2019 inventory is public. See
+[`reading.md`](reading.md) §5. What is still missing in the open is the rest of the chain:
+concentrations to deaths to rupees, per measure.
+
 ## The short version
 
 1. **Open code on Indian air is thin and comes from three or four places.** CREA

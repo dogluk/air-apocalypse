@@ -134,7 +134,7 @@ def test_assets_the_page_loads_exist(page):
     built = {p.relative_to(STATIC).as_posix() for p in STATIC.rglob("*") if p.is_file()}
     built |= {"assets/airhealth.css", "start.txt"}
     for ref in set(re.findall(r'(?:href|src)="/([^"#?]*)"', page)):
-        if ref and not ref.startswith(("cities/", "open-work")):
+        if ref and not ref.startswith(("cities/", "open-work", "network")):
             assert ref in built, ref
     for ref in re.findall(r'url\("/([^"]+)"\)', (SRC / "airhealth.css").read_text()):
         assert ref in built, ref

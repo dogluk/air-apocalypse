@@ -40,7 +40,7 @@
 
 <h2 id="where-the-smoke-goes">Where the smoke goes</h2>
 
-<p>India has no open table of how much PM2.5 a tonne emitted in one district adds in another. For crop burning the model stands on a stand-in, a global model’s source shares multiplied by satellite PM2.5. It puts India’s exposure to crop-burning smoke at {{ a.smoke.ours }} μg/m³. Lan et al. 2022 put it at {{ a.smoke.lan }}.</p>
+<p>India has no open national table of how much PM2.5 a tonne emitted in one district adds in another. The nearest thing is <a href="https://www.nature.com/articles/s44407-026-00109-x">PAVITRA</a>, whose runs for districts of the Indo-Gangetic Plain are now open; the model does not use them yet. For crop burning the model stands on a stand-in, a global model’s source shares multiplied by satellite PM2.5. It puts India’s exposure to crop-burning smoke at {{ a.smoke.ours }} μg/m³. Lan et al. 2022 put it at {{ a.smoke.lan }}.</p>
 
 {% include fig/smoke.html %}
 
@@ -71,7 +71,7 @@
 <p>The inputs that reorder the ranking are the ones worth paying to settle.</p>
 
 <ul>
-  <li><strong>Where smoke goes.</strong> An open source-receptor table for India, by district, sector and season. It fixes the {{ a.smoke.fold }}-fold gap above and every regional measure with it.</li>
+  <li><strong>Where smoke goes.</strong> An open source-receptor table for all of India, by district, sector and season. PAVITRA’s open runs cover the Indo-Gangetic Plain as annual averages; putting them in comes first. It fixes the {{ a.smoke.fold }}-fold gap above and every regional measure with it.</li>
   <li><strong>What the top two cost in full.</strong> Ending waste burning and controlling construction dust rank first on an enforcement budget. Someone has to count collection, compliance and treatment.</li>
   <li><strong>How much the stubble measures cut.</strong> Payments not to burn and subsidised machines, measured at scale against monitors.</li>
   <li><strong>How much paving and sweeping cut road dust</strong>, measured in an Indian city. The transport and dust effects here are borrowed from Delhi.</li>
@@ -79,7 +79,7 @@
   <li><strong>Counts for the other forty-nine cities.</strong> Most measures are scored in one city because the per-city number they need, generator capacity or kiln counts, has not been published.</li>
 </ul>
 
-{% if a.open_work %}<p>The repository keeps the full list: <a href="/open-work/">{{ a.open_work.n }} open items</a>, each with what to read, the file it lands in and the check that proves it.</p>
+{% if a.open_work %}<p>The full list: <a href="/open-work/">{{ a.open_work.n }} open items</a>.</p>
 {% endif %}
 {% if page.grants_url %}
 <p>I am putting small grants behind these. <a href="{{ page.grants_url }}">How to apply</a>.</p>

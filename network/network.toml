@@ -1,0 +1,1128 @@
+# The air network: labs, organisations, funders and people working on India's air.
+#
+# Public facts only. No email addresses, phone numbers, outreach status or private notes:
+# those live in the Attio CRM (network/sync_attio.py) and never in this repository.
+# site/network_page.py renders this file to https://airhealth.dev/network/.
+#
+# Fields
+#   id         stable slug, never reused
+#   kind       person | lab | org | funder | company | government | media
+#   name       as they write it
+#   org        for people: the id of their organisation entry, if it has one
+#   role       for people: title or position, as public
+#   where      city, country
+#   focus      tags from FOCUS in site/network_page.py
+#   does       one or two sentences on what they do that matters to this project
+#   links      public pages only (site, paper, code, profile); https
+#   open_work  OW-NNN items in docs/open-work.md they could help close
+#   seen       O = read at source, S = seen in a search result, R = recalled, unchecked
+#   from       where in this repo the entry was found
+#
+# To be removed from this list, open an issue on the repository.
+
+# ---------------------------------------------------------------- funders
+
+[[entry]]
+id = "coefficient-giving"
+kind = "funder"
+name = "Coefficient Giving (Air Quality Fund)"
+focus = ["funding", "measurement", "governance", "modelling"]
+does = "Formerly Open Philanthropy. The largest health-focused air-quality funder in South Asia: monitoring, technical assistance to governments, source-specific work (kilns, stubble) and field-building."
+links = { site = "https://coefficientgiving.org/funds/air-quality/", report = "https://coefficientgiving.org/research/south-asian-air-quality/" }
+open_work = ["OW-044"]
+seen = "O"
+from = "lit/landscape.md B4; lit/reading.md §3"
+
+[[entry]]
+id = "epic-air-quality-fund"
+kind = "funder"
+name = "EPIC Air Quality Fund"
+org = "epic-uchicago"
+focus = ["funding", "measurement", "data"]
+does = "Awards of about $50,000 (low-cost sensors) to $75,000 (reference grade) over 18 months, renewable twice, to in-country groups where one monitoring effort can move national policy. All data must be fully open. Seeded by Open Philanthropy."
+links = { site = "https://aqfund.epic.uchicago.edu/", how_it_funds = "https://aqfund.epic.uchicago.edu/about/how-we-fund/", call = "https://aqfund.epic.uchicago.edu/call-for-proposals/" }
+seen = "O"
+from = "lit/landscape.md B4; lit/reading.md §3"
+
+[[entry]]
+id = "clean-air-fund"
+kind = "funder"
+name = "Clean Air Fund"
+focus = ["funding", "data", "policy"]
+does = "India is one of its oldest portfolios, focused on the Indo-Gangetic Plain; funds data work and technical assistance, including IIT Kanpur's centre of excellence."
+links = { site = "https://www.cleanairfund.org/geography/india/" }
+seen = "S"
+from = "lit/landscape.md B4"
+
+[[entry]]
+id = "rainmatter"
+kind = "funder"
+name = "Rainmatter Foundation"
+where = "Bengaluru, India"
+focus = ["funding", "data"]
+does = "Zerodha's foundation. Funds Asar, CEEW and Climate Trends, runs a small-grants programme that names air pollution, and launched an open air-quality data platform in 2026."
+links = { grants = "https://grove.rainmatter.org/t/the-rainmatter-small-grants-programme/133", blog = "https://nithinkamath.me/blog/bringing-air-quality-data-closer-to-people/" }
+seen = "S"
+from = "lit/open-work-and-people.md"
+
+[[entry]]
+id = "shakti"
+kind = "funder"
+name = "Shakti Sustainable Energy Foundation"
+focus = ["funding", "measurement"]
+does = "Funded the 2018–19 Respirer and IIT Kanpur ten-city sensor network and wrote a 2022 report on the clean-air funding landscape."
+links = { report = "https://shaktifoundation.in/wp-content/uploads/2022/05/Funding-AQ-Action.pdf" }
+seen = "S"
+from = "lit/landscape.md B4"
+
+[[entry]]
+id = "world-bank"
+kind = "funder"
+name = "World Bank (South Asia clean air)"
+focus = ["funding", "governance"]
+does = "Approved clean-air programmes for Uttar Pradesh and Haryana in Dec 2025; also an Open Philanthropy grantee for Indo-Gangetic Plain air quality."
+links = { release = "https://www.worldbank.org/en/news/press-release/2025/12/10/india-world-bank-approves-financing-for-programs-to-promote-clean-air-in-haryana-and-uttar-pradesh-states" }
+seen = "S"
+from = "lit/landscape.md B4"
+
+[[entry]]
+id = "founders-pledge"
+kind = "funder"
+name = "Founders Pledge"
+focus = ["funding", "economics"]
+does = "Wrote a 2022 cause report on air pollution: prioritise policy and monitoring in neglected, fast-growing regions."
+links = { report = "https://forum.effectivealtruism.org/posts/Td4nkg4v2spDgyyKL/air-pollution-founders-pledge-cause-report" }
+seen = "S"
+from = "lit/open-work-and-people.md"
+
+[[entry]]
+id = "bloomberg-philanthropies"
+kind = "funder"
+name = "Bloomberg Philanthropies"
+focus = ["funding", "governance"]
+does = "Technical-assistance initiative for India's National Clean Air Programme with TERI and Shakti (2019); supporter of IIT Kanpur's ATMAN centre; Breathe Cities."
+links = { article = "https://climatesamurai.com/2019/02/12/bloomberg-philanthropies-announces-initiative-to-support-indias-national-clean-air-program/" }
+seen = "S"
+from = "lit/landscape.md B4"
+
+# ---------------------------------------------------------------- labs and research groups
+
+[[entry]]
+id = "atman-iitk"
+kind = "lab"
+name = "ATMAN Centre of Excellence, IIT Kanpur"
+where = "Kanpur, India"
+focus = ["measurement", "sensors", "source-apportionment"]
+does = "Runs AMRIT, the rural low-cost sensor network across every block of Bihar and Uttar Pradesh, plus sensor R&D and airshed work."
+links = { site = "https://atman.urbansciences.in/amrit/" }
+open_work = ["OW-033", "OW-049"]
+seen = "O"
+from = "lit/landscape.md B2; lit/reading.md §8"
+
+[[entry]]
+id = "cstep"
+kind = "lab"
+name = "CSTEP (Center for Study of Science, Technology and Policy)"
+where = "Bengaluru, India"
+focus = ["measurement", "sensors", "modelling", "source-apportionment"]
+does = "Runs Bengaluru's multipollutant sensor network and the Indi-SET sensor evaluation centre; builds a reduced-complexity source model for India with Carnegie Mellon."
+links = { site = "https://cstep.in/" }
+open_work = ["OW-015", "OW-016", "OW-018", "OW-019", "OW-058"]
+seen = "S"
+from = "lit/landscape.md B2; lit/reading.md §3"
+
+[[entry]]
+id = "pavitra-tool"
+kind = "lab"
+name = "PAVITRA (IIT Bombay with UC Berkeley, University of Washington and CSTEP)"
+where = "Mumbai, India"
+focus = ["modelling", "emissions", "source-apportionment", "policy"]
+does = "India's reduced-complexity air model: InMAP rebuilt from an Indian WRF-Chem run and driven by the SMoG-COALESCE 2019 inventory, so a sector's emissions in one district can be turned into PM2.5 everywhere in about an hour. Its district and sector runs for the Indo-Gangetic Plain are open on Zenodo; the tool and a dashboard are in beta with state pollution boards."
+links = { preprint = "https://chemrxiv.org/doi/abs/10.26434/chemrxiv.15008347/v1", airsheds = "https://www.nature.com/articles/s44407-026-00109-x", data = "https://doi.org/10.5281/zenodo.22755331", code = "https://github.com/INMAP-PAVITRA/InMAP-PAVITRA", inventory = "https://doi.org/10.5281/zenodo.18128277" }
+open_work = ["OW-025", "OW-026", "OW-027", "OW-015", "OW-044"]
+seen = "O"
+from = "lit/reading.md §5"
+
+[[entry]]
+id = "urbanemissions"
+kind = "lab"
+name = "UrbanEmissions.Info"
+focus = ["emissions", "modelling", "data"]
+does = "Open emission inventories, forecasts and monitoring-needs tools; most of the open code on Indian air comes from here."
+links = { code = "https://github.com/urbanemissionsinfo" }
+open_work = ["OW-015", "OW-040", "OW-049"]
+seen = "O"
+from = "lit/open-work-and-people.md"
+
+[[entry]]
+id = "crea"
+kind = "lab"
+name = "CREA (Centre for Research on Energy and Clean Air)"
+focus = ["emissions", "health", "coal", "data"]
+does = "Health-impact code (creahia), daily 10 km PM2.5 for India (pm25ml), coal-plant studies and monthly NCAP trackers."
+links = { site = "https://energyandcleanair.org/", code = "https://github.com/energyandcleanair" }
+open_work = ["OW-026", "OW-027", "OW-002"]
+seen = "O"
+from = "lit/open-work-and-people.md"
+
+[[entry]]
+id = "epic-uchicago"
+kind = "lab"
+name = "EPIC, University of Chicago (and EPIC India)"
+focus = ["economics", "health", "data"]
+does = "The Air Quality Life Index and the economics behind India's emissions markets."
+links = { aqli = "https://aqli.epic.uchicago.edu/about/methodology/", code = "https://github.com/aqli-epic" }
+open_work = ["OW-003", "OW-029"]
+seen = "O"
+from = "lit/reading.md §6"
+
+[[entry]]
+id = "emissions-market-accelerator"
+kind = "org"
+name = "Emissions Market Accelerator"
+where = "India"
+focus = ["economics", "policy", "measurement"]
+does = "Scaling the Surat particulate emissions market to other Indian states."
+links = { site = "https://emissionsmarkets.org/evidence-from-india/" }
+open_work = ["OW-029", "OW-038"]
+seen = "S"
+from = "lit/open-work-and-people.md"
+
+[[entry]]
+id = "iitd-cas"
+kind = "lab"
+name = "Centre for Atmospheric Sciences, IIT Delhi"
+where = "Delhi, India"
+focus = ["satellites", "health", "measurement"]
+does = "Satellite-derived PM2.5 and exposure (SAANS); evaluated A-PAG's dispersed-sources programme with calibrated low-cost sensors."
+links = { study = "https://a-pag.org/wp-content/uploads/2024/10/IIT-Delhi_Impact-Assessment-Study.pdf" }
+open_work = ["OW-058", "OW-065", "OW-062"]
+seen = "O"
+from = "lit/reading.md §7"
+
+[[entry]]
+id = "iitgn-sustainability-lab"
+kind = "lab"
+name = "Sustainability Lab, IIT Gandhinagar"
+where = "Gandhinagar, India"
+focus = ["data", "sensors", "brick-kilns"]
+does = "Machine learning for air quality: a hand-validated database of 62,671 South Asian brick kilns, sensor placement, an LLM benchmark. Open by default."
+links = { code = "https://github.com/sustainability-lab" }
+open_work = ["OW-030", "OW-037"]
+seen = "O"
+from = "lit/open-work-and-people.md"
+
+[[entry]]
+id = "iitm-pune"
+kind = "government"
+name = "Indian Institute of Tropical Meteorology (IITM)"
+where = "Pune, India"
+focus = ["modelling", "measurement"]
+does = "Runs Delhi's air-quality early-warning system and the decision-support system, and SAFAR's city stations."
+links = { site = "https://ews.tropmet.res.in/" }
+open_work = ["OW-047", "OW-048"]
+seen = "S"
+from = "lit/landscape.md B1"
+
+[[entry]]
+id = "ilk-labs"
+kind = "lab"
+name = "ILK Labs"
+where = "Bengaluru, India"
+focus = ["measurement", "sensors", "data"]
+does = "Mobile monitoring and open tools; co-ran the Bengaluru mobile mapping."
+open_work = ["OW-058"]
+seen = "S"
+from = "lit/landscape.md B2"
+
+[[entry]]
+id = "hei"
+kind = "lab"
+name = "Health Effects Institute (Global Initiatives)"
+focus = ["health", "data"]
+does = "Health evidence and data access in South Asia; State of Global Air; assessment of Indian cities since NCAP."
+links = { site = "https://www.healtheffects.org/about/global" }
+open_work = ["OW-006", "OW-008"]
+seen = "S"
+from = "lit/landscape.md B4"
+
+[[entry]]
+id = "ccapc"
+kind = "lab"
+name = "Collaborative Clean Air Policy Centre (CCAPC)"
+focus = ["household-fuel", "policy", "health"]
+does = "Policy briefs, including the comparison showing household solid fuel is a median ~30% of India's ambient PM2.5 across seven modelling studies."
+links = { brief = "https://ccapc.org.in/policy-briefs/2019/5/30/the-contribution-of-household-fuels-to-ambient-air-pollution-in-india-a-comparison-of-recent-estimates" }
+open_work = ["OW-063", "OW-020"]
+seen = "S"
+from = "lit/open-work-and-people.md"
+
+[[entry]]
+id = "pavana"
+kind = "lab"
+name = "PAVANA, Pahlé India Foundation"
+where = "New Delhi, India"
+focus = ["health", "policy", "governance", "economics"]
+does = "Centre for Air Pollution and Environmental Health at a Delhi policy think tank. Synthesises India's own health evidence, costs interventions by sector, and has asked CPCB to move the clean-air programme's metric from PM10 to population-weighted PM2.5 and link it to health records."
+links = { site = "https://pahleindia.org/pavana/", brief = "https://pahleindia.org/wp-content/uploads/2026/07/PAVANA_Policy-Brief_CPCB.pdf" }
+open_work = ["OW-044", "OW-049"]
+seen = "O"
+from = "lit/reading.md §9"
+
+# ---------------------------------------------------------------- organisations
+
+[[entry]]
+id = "ceew"
+kind = "org"
+name = "CEEW (Council on Energy, Environment and Water)"
+focus = ["stubble", "household-fuel", "policy", "measurement"]
+does = "Air-quality research on cooking fuel and crop-residue supply chains; partner in the Berkeley–IIT Delhi sensor network."
+links = { report = "https://www.ceew.in/publications/ex-situ-crop-residue-management-scalable-solution-for-paddy-stubble-burning" }
+open_work = ["OW-025", "OW-028", "OW-053", "OW-064"]
+seen = "O"
+from = "lit/reading.md §5"
+
+[[entry]]
+id = "cse"
+kind = "org"
+name = "Centre for Science and Environment (CSE)"
+focus = ["policy", "measurement", "transport"]
+does = "Monitoring-gap analyses and winter source tracking for Delhi."
+links = { note = "https://www.cseindia.org/Note-AQM-Network-analysis.pdf" }
+open_work = ["OW-049"]
+seen = "O"
+from = "lit/reading.md §5, §8"
+
+[[entry]]
+id = "janaagraha"
+kind = "org"
+name = "Janaagraha"
+where = "Bengaluru, India"
+focus = ["governance", "policy"]
+does = "City governance research; followed National Clean Air Programme money through nine million-plus cities and argues for city Clean Air Cells with ring-fenced funds."
+links = { article = "https://citizenmatters.in/air-quality-management-is-a-governance-problem-not-just-an-environmental-one/" }
+open_work = ["OW-017", "OW-061"]
+seen = "O"
+from = "lit/reading.md §9"
+
+[[entry]]
+id = "a-pag"
+kind = "org"
+name = "A-PAG (Air Pollution Action Group)"
+where = "Delhi, India"
+focus = ["dust", "waste", "governance"]
+does = "Runs the dispersed-sources programme with urban local bodies in Delhi and other cities: paving, potholes, debris and garbage burning, tracked issue by issue."
+links = { study = "https://a-pag.org/wp-content/uploads/2024/10/IIT-Delhi_Impact-Assessment-Study.pdf" }
+open_work = ["OW-058", "OW-061", "OW-062", "OW-065"]
+seen = "O"
+from = "lit/reading.md §7"
+
+[[entry]]
+id = "icct"
+kind = "org"
+name = "ICCT (International Council on Clean Transportation)"
+focus = ["transport", "measurement"]
+does = "Roadside remote sensing of real-world vehicle emissions in India; early results led the Supreme Court to order an official pilot."
+links = { interview = "https://indianexpress.com/article/technology/air-pollution-india-explained-pm25-solutions-tech-interview-10654248/" }
+open_work = ["OW-016", "OW-039", "OW-059"]
+seen = "S"
+from = "lit/reading.md §3"
+
+[[entry]]
+id = "teri"
+kind = "org"
+name = "TERI (The Energy and Resources Institute)"
+focus = ["source-apportionment", "modelling", "policy"]
+does = "City source-apportionment studies (receptor and CMAQ side by side for some cities) and work on clean-air finance."
+open_work = ["OW-009", "OW-010", "OW-015"]
+seen = "S"
+from = "lit/city-sources.md"
+
+[[entry]]
+id = "wri-india"
+kind = "org"
+name = "WRI India"
+focus = ["governance", "transport"]
+does = "Open Philanthropy grantee for city-government support on clean air."
+open_work = ["OW-016", "OW-039"]
+seen = "S"
+from = "lit/landscape.md B4"
+
+[[entry]]
+id = "asar"
+kind = "org"
+name = "Asar"
+where = "India"
+focus = ["governance", "policy"]
+does = "Runs Clean Air Hubs; funded by Open Philanthropy and Rainmatter."
+seen = "S"
+from = "lit/landscape.md B4"
+
+[[entry]]
+id = "gdi-partners"
+kind = "org"
+name = "GDi Partners"
+where = "India"
+focus = ["governance", "stubble"]
+does = "Air-quality governance support, including a team embedded with the Punjab government on stubble programme delivery."
+open_work = ["OW-057", "OW-064"]
+seen = "S"
+from = "lit/landscape.md B4; lit/reading.md §3"
+
+[[entry]]
+id = "climate-trends"
+kind = "org"
+name = "Climate Trends"
+focus = ["policy", "journalism"]
+does = "Climate and air-quality communications research; Rainmatter grantee."
+seen = "S"
+from = "lit/open-work-and-people.md"
+
+[[entry]]
+id = "openaq"
+kind = "org"
+name = "OpenAQ"
+focus = ["data", "measurement"]
+does = "Open global air-quality data platform and API."
+links = { code = "https://github.com/openaq" }
+seen = "O"
+from = "lit/open-work-and-people.md"
+
+[[entry]]
+id = "vital-strategies"
+kind = "org"
+name = "Vital Strategies"
+focus = ["household-fuel", "health", "policy"]
+does = "Cost work on LPG refill subsidies (2024), one of the inputs the model is missing."
+open_work = ["OW-020", "OW-063"]
+seen = "S"
+from = "docs/open-work.md"
+
+# ---------------------------------------------------------------- companies (sensors, data)
+
+[[entry]]
+id = "respirer"
+kind = "company"
+name = "Respirer Living Sciences"
+focus = ["sensors", "data"]
+does = "Low-cost sensor maker and data platform; one of AMRIT's two hardware suppliers; open-sourced a version of its data hub."
+links = { site = "https://respirer.in/our-projects/project-amrit", code = "https://github.com/respirer-living-sciences/unicef-os-codebase" }
+open_work = ["OW-049"]
+seen = "S"
+from = "lit/landscape.md B2"
+
+[[entry]]
+id = "airveda"
+kind = "company"
+name = "Airveda"
+focus = ["sensors"]
+does = "Low-cost sensor maker; AMRIT's other hardware supplier; supplied the sensors for IIT Delhi's dispersed-sources study."
+links = { site = "https://www.airveda.com/blog/iit-kanpur" }
+seen = "S"
+from = "lit/landscape.md B2"
+
+[[entry]]
+id = "aurassure"
+kind = "company"
+name = "Aurassure"
+where = "Bhubaneswar, India"
+focus = ["sensors", "data"]
+does = "Sensor network company; says it is Google's largest Air View+ partner in India."
+links = { article = "https://yourstory.com/2025/06/aurassure-climate-risk-data-platform" }
+seen = "S"
+from = "lit/landscape.md B2"
+
+[[entry]]
+id = "oizom"
+kind = "company"
+name = "Oizom"
+where = "Ahmedabad, India"
+focus = ["sensors", "dust"]
+does = "Sensor maker with Smart City and construction-site deployments."
+links = { release = "https://prnewswire.com/in/news-releases/oizom-sets-up-129-air-quality-monitors-across-9-smart-cities-in-india-836305727.html" }
+open_work = ["OW-018"]
+seen = "S"
+from = "lit/landscape.md B2"
+
+[[entry]]
+id = "airgradient"
+kind = "company"
+name = "AirGradient"
+focus = ["sensors", "data"]
+does = "Open-hardware monitors with a fully open public API; a few dozen public locations in India."
+links = { api = "https://api.airgradient.com/public/api/v1/world/locations/measures/current" }
+seen = "O"
+from = "lit/landscape.md B2"
+
+# ---------------------------------------------------------------- government
+
+[[entry]]
+id = "cpcb"
+kind = "government"
+name = "Central Pollution Control Board (CPCB)"
+where = "India"
+focus = ["measurement", "governance"]
+does = "Runs the national continuous monitoring network and the National Clean Air Programme's tracking portal (PRANA)."
+links = { portal = "https://airquality.cpcb.gov.in/ccr/" }
+open_work = ["OW-049"]
+seen = "O"
+from = "lit/landscape.md B1"
+
+# ---------------------------------------------------------------- people: modellers and measurers
+
+[[entry]]
+id = "sarath-guttikunda"
+kind = "person"
+name = "Sarath Guttikunda"
+org = "urbanemissions"
+role = "Founder, UrbanEmissions.Info; TRIP Centre, IIT Delhi"
+focus = ["emissions", "modelling"]
+does = "Thinks in box models; showed smog towers cannot scale; runs most of the open Indian emissions code and a 1990–2022 review of what pollutes Delhi."
+links = { review = "https://www.mdpi.com/2071-1050/15/5/4209", smog_towers = "https://www.mdpi.com/2073-4433/11/9/922" }
+open_work = ["OW-015", "OW-040", "OW-044"]
+seen = "S"
+from = "lit/open-work-and-people.md"
+
+[[entry]]
+id = "sai-krishna-dammalapati"
+kind = "person"
+name = "Sai Krishna Dammalapati"
+role = "Research Associate, UrbanEmissions.Info"
+org = "urbanemissions"
+focus = ["data", "emissions"]
+does = "Data and code behind UrbanEmissions' CPCB bulletin archive and inventory archive."
+links = { code = "https://github.com/urbanemissionsinfo/AQI_bulletins" }
+seen = "O"
+from = "lit/open-work-and-people.md"
+
+[[entry]]
+id = "lauri-myllyvirta"
+kind = "person"
+name = "Lauri Myllyvirta"
+org = "crea"
+role = "Lead Analyst, CREA"
+focus = ["coal", "emissions", "health"]
+does = "Bottom-up coal-plant emissions for India; contributor to creahia, the natural benchmark for this model's health step."
+links = { code = "https://github.com/energyandcleanair/creahia" }
+open_work = ["OW-026", "OW-027", "OW-002"]
+seen = "S"
+from = "lit/open-work-and-people.md"
+
+[[entry]]
+id = "sunil-dahiya"
+kind = "person"
+name = "Sunil Dahiya"
+role = "Founder and Lead Analyst, Envirocatalysts"
+focus = ["coal", "policy"]
+does = "Argues for state emission-load targets in tonnes rather than concentration targets, and for restoring flue-gas desulphurisation near Delhi."
+links = { op_ed = "https://www.timesnownews.com/opinion/india/delhi-needs-emission-cuts-in-tonnes-to-reduce-air-pollution-not-emergency-curbs-every-winter-article-156479668" }
+open_work = ["OW-026"]
+seen = "O"
+from = "lit/open-work-and-people.md"
+
+[[entry]]
+id = "hiren-jethva"
+kind = "person"
+name = "Hiren Jethva"
+role = "Senior Research Scientist, Morgan State University at NASA Goddard"
+focus = ["satellites", "stubble"]
+does = "Shows with a geostationary satellite that Punjab burning moved to late afternoon, after the polar overpasses, so official fire counts undercount."
+links = { paper = "https://www.mdpi.com/2072-4292/18/10/1506", nasa = "https://science.nasa.gov/earth/earth-observatory/new-timing-for-stubble-burning-in-india/" }
+open_work = ["OW-025", "OW-011", "OW-028"]
+seen = "O"
+from = "lit/open-work-and-people.md"
+
+[[entry]]
+id = "tina-liu"
+kind = "person"
+name = "Tianjia (Tina) Liu"
+role = "Assistant Professor, Geography, University of British Columbia"
+focus = ["stubble", "satellites", "emissions"]
+does = "Agricultural-fire emissions and 30 m burned area for north-west India, all on GitHub."
+links = { code = "https://github.com/tianjialiu/SAGE-IGP" }
+open_work = ["OW-025", "OW-028"]
+seen = "O"
+from = "lit/open-work-and-people.md"
+
+[[entry]]
+id = "nipun-batra"
+kind = "person"
+name = "Nipun Batra"
+org = "iitgn-sustainability-lab"
+role = "Associate Professor, IIT Gandhinagar; leads the Sustainability Lab"
+where = "Gandhinagar, India"
+focus = ["data", "brick-kilns", "sensors"]
+does = "Leads the Sustainability Lab: kiln detection, sensor placement, VayuBench."
+links = { code = "https://github.com/sustainability-lab" }
+open_work = ["OW-030", "OW-037"]
+seen = "O"
+from = "lit/open-work-and-people.md"
+
+[[entry]]
+id = "r-subramanian"
+kind = "person"
+name = "R. Subramanian"
+where = "Bengaluru, India"
+role = "Independent consultant; formerly Sector Head, Air Quality, CSTEP"
+focus = ["emissions", "sensors"]
+does = "Points out that the latest public national inventory is probably from 2015 and calls for a new one; co-author on the Delhi low-cost sensor papers; led CSTEP's air-quality work until 2025."
+open_work = ["OW-015"]
+seen = "O"
+from = "lit/open-work-and-people.md"
+
+[[entry]]
+id = "gufran-beig"
+kind = "person"
+name = "Gufran Beig"
+role = "Chair Professor, NIAS Bengaluru; founder of SAFAR"
+focus = ["emissions", "transport", "modelling"]
+does = "Built SAFAR; argues in sources, not processes, and has sized the transport share of Delhi's PM2.5."
+links = { op_ed = "https://indianexpress.com/article/opinion/columns/delhi-air-pollution-january-aqi-stubble-burning-10496537/" }
+open_work = ["OW-016", "OW-039"]
+seen = "O"
+from = "lit/open-work-and-people.md"
+
+[[entry]]
+id = "sn-tripathi"
+kind = "person"
+name = "S. N. Tripathi"
+org = "atman-iitk"
+role = "Professor, IIT Kanpur; Dean, Kotak School of Sustainability"
+where = "Kanpur, India"
+focus = ["sensors", "source-apportionment", "measurement"]
+does = "Runs ATMAN and AMRIT, the largest rural sensor network in India; real-time source apportionment."
+links = { project = "https://atman.urbansciences.in/amrit/", article = "https://india.mongabay.com/2026/07/the-hidden-burden-of-rural-air-pollution/" }
+open_work = ["OW-033", "OW-049", "OW-037"]
+seen = "O"
+from = "lit/landscape.md B5; lit/reading.md §8"
+
+[[entry]]
+id = "sagnik-dey"
+kind = "person"
+name = "Sagnik Dey"
+org = "iitd-cas"
+role = "Head, Centre for Atmospheric Sciences, IIT Delhi"
+where = "New Delhi, India"
+focus = ["satellites", "health", "dust"]
+does = "Satellite PM2.5 and exposure; led the IIT Delhi evaluation of A-PAG's road-dust fixes; co-author on household fuel's ambient share."
+links = { study = "https://a-pag.org/wp-content/uploads/2024/10/IIT-Delhi_Impact-Assessment-Study.pdf" }
+open_work = ["OW-058", "OW-065", "OW-052"]
+seen = "O"
+from = "lit/reading.md §7; lit/landscape.md B5"
+
+[[entry]]
+id = "chandra-venkataraman"
+kind = "person"
+name = "Chandra Venkataraman"
+role = "Professor, Chemical Engineering, IIT Bombay"
+where = "Mumbai, India"
+focus = ["emissions", "modelling"]
+does = "Leads PAVITRA and the SMoG-COALESCE emission inventory; black carbon."
+org = "pavitra-tool"
+links = { preprint = "https://chemrxiv.org/doi/abs/10.26434/chemrxiv.15008347/v1" }
+open_work = ["OW-015", "OW-021"]
+seen = "O"
+from = "lit/landscape.md B5"
+
+[[entry]]
+id = "srinidhi-balasubramanian"
+kind = "person"
+name = "Srinidhi Balasubramanian"
+org = "pavitra-tool"
+role = "IIT Bombay; co-principal investigator, PAVITRA"
+where = "Mumbai, India"
+focus = ["modelling", "emissions"]
+does = "First author of the PAVITRA preprint: over 2,000 runs of sector contributions at national, state and city scale."
+links = { preprint = "https://chemrxiv.org/doi/abs/10.26434/chemrxiv.15008347/v1" }
+open_work = ["OW-025", "OW-015", "OW-044"]
+seen = "O"
+from = "lit/reading.md §5"
+
+[[entry]]
+id = "neeldip-barman"
+kind = "person"
+name = "Neeldip Barman"
+org = "pavitra-tool"
+role = "Centre for Climate Studies, IIT Bombay"
+where = "Mumbai, India"
+focus = ["modelling", "stubble"]
+does = "First author of the airshed paper whose district and sector runs for Punjab, Haryana, Delhi, UP, Bihar and West Bengal are open on Zenodo."
+links = { paper = "https://www.nature.com/articles/s44407-026-00109-x", data = "https://doi.org/10.5281/zenodo.22755331" }
+open_work = ["OW-025"]
+seen = "O"
+from = "lit/reading.md §5"
+
+[[entry]]
+id = "piyush-bhardwaj"
+kind = "person"
+name = "Piyush Bhardwaj"
+org = "cstep"
+role = "CSTEP; PAVITRA beta-testing contact"
+where = "Bengaluru, India"
+focus = ["modelling", "policy"]
+does = "CSTEP's lead on PAVITRA and the contact for beta access to the tool and dashboard."
+links = { project = "https://cstep.in/projects/pavitra-an-air-pollution-intervention-tool-for-india/" }
+open_work = ["OW-025", "OW-015"]
+seen = "O"
+from = "lit/reading.md §5"
+
+[[entry]]
+id = "sachin-ghude"
+kind = "person"
+name = "Sachin Ghude"
+org = "iitm-pune"
+role = "Scientist F, IITM Pune"
+where = "Pune, India"
+focus = ["modelling"]
+does = "Forecasting and Delhi's early-warning system; estimated how much rain cloud seeding would need to clean Delhi's air."
+links = { article = "https://india.mongabay.com/2025/11/cloud-seeding-not-a-proven-solution-for-air-pollution/" }
+open_work = ["OW-047", "OW-048"]
+seen = "O"
+from = "lit/landscape.md B5; lit/reading.md §7"
+
+[[entry]]
+id = "joshua-apte"
+kind = "person"
+name = "Joshua Apte"
+role = "Associate Professor, UC Berkeley"
+focus = ["measurement", "sensors", "health"]
+does = "Mobile monitoring and exposure science; led the Berkeley–IIT Delhi–CEEW sensor network; co-author on the Bengaluru mapping."
+open_work = ["OW-049", "OW-060"]
+seen = "O"
+from = "lit/landscape.md B5"
+
+[[entry]]
+id = "julian-marshall"
+kind = "person"
+name = "Julian Marshall"
+role = "Professor, Civil and Environmental Engineering, University of Washington"
+focus = ["modelling", "health"]
+does = "Reduced-complexity models; a co-author on the Bengaluru mapping."
+open_work = ["OW-015"]
+seen = "O"
+from = "lit/landscape.md B5"
+
+[[entry]]
+id = "pratima-singh"
+kind = "person"
+name = "Pratima Singh"
+org = "cstep"
+role = "Senior Research Scientist, CSTEP"
+where = "Bengaluru, India"
+focus = ["sensors", "measurement"]
+does = "Sensor evaluation and Bengaluru's network at CSTEP."
+open_work = ["OW-058", "OW-015"]
+seen = "O"
+from = "lit/landscape.md B5"
+
+[[entry]]
+id = "v-sreekanth"
+kind = "person"
+name = "V. Sreekanth"
+org = "wri-india"
+role = "Program Head, Clean Air Science, WRI India"
+where = "Bengaluru, India"
+focus = ["sensors", "measurement"]
+does = "Sensor evaluation and Bengaluru's network at CSTEP until 2026; now leads clean-air science at WRI India, including road-dust work."
+open_work = ["OW-058", "OW-015"]
+seen = "S"
+from = "lit/landscape.md B5"
+
+[[entry]]
+id = "adithi-upadhya"
+kind = "person"
+name = "Adithi Upadhya"
+org = "ilk-labs"
+role = "Researcher; formerly ILK Labs"
+where = "Bengaluru, India"
+focus = ["measurement", "data"]
+does = "Mobile monitoring and open data tools (pollucheck)."
+links = { code = "https://github.com/adithirgis/pollucheck" }
+open_work = ["OW-058"]
+seen = "S"
+from = "lit/landscape.md B5"
+
+[[entry]]
+id = "meenakshi-kushwaha"
+kind = "person"
+name = "Meenakshi Kushwaha"
+org = "ilk-labs"
+role = "Co-founder, ILK Labs"
+where = "Bengaluru, India"
+focus = ["measurement"]
+does = "Mobile monitoring in Bengaluru."
+open_work = ["OW-058"]
+seen = "O"
+from = "lit/landscape.md B5"
+
+[[entry]]
+id = "ronak-sutaria"
+kind = "person"
+name = "Ronak Sutaria"
+org = "respirer"
+role = "Founder and CEO, Respirer Living Sciences"
+where = "Mumbai, India"
+focus = ["sensors", "data"]
+does = "Builds the sensor network behind much of AMRIT and an NCAP tracker."
+open_work = ["OW-049"]
+seen = "O"
+from = "lit/landscape.md B2, B5"
+
+[[entry]]
+id = "namita-gupta"
+kind = "person"
+name = "Namita Gupta"
+org = "airveda"
+role = "Founder, Airveda"
+where = "Gurugram, India"
+focus = ["sensors"]
+does = "Builds low-cost monitors used in AMRIT and in IIT Delhi's hotspot study."
+seen = "S"
+from = "lit/landscape.md B5"
+
+[[entry]]
+id = "kalpana-balakrishnan"
+kind = "person"
+name = "Kalpana Balakrishnan"
+role = "Dean (Research), SRIHER Chennai"
+where = "Chennai, India"
+focus = ["household-fuel", "health"]
+does = "Household air pollution and health cohorts."
+open_work = ["OW-063", "OW-060"]
+seen = "O"
+from = "lit/landscape.md B5"
+
+[[entry]]
+id = "pallavi-pant"
+kind = "person"
+name = "Pallavi Pant"
+org = "hei"
+role = "Health Effects Institute"
+focus = ["health", "data"]
+does = "Health evidence and data access in South Asia."
+open_work = ["OW-006", "OW-008", "OW-044"]
+seen = "O"
+from = "lit/landscape.md B5"
+
+[[entry]]
+id = "ajay-pillarisetti"
+kind = "person"
+name = "Ajay Pillarisetti"
+role = "Assistant Professor, UC Berkeley School of Public Health"
+focus = ["household-fuel", "health"]
+does = "Co-author of the comparison that puts household solid fuel at a median ~30% of India's ambient PM2.5."
+links = { brief = "https://ccapc.org.in/policy-briefs/2019/5/30/the-contribution-of-household-fuels-to-ambient-air-pollution-in-india-a-comparison-of-recent-estimates" }
+open_work = ["OW-063", "OW-020"]
+seen = "S"
+from = "lit/open-work-and-people.md"
+
+[[entry]]
+id = "sourangsu-chowdhury"
+kind = "person"
+name = "Sourangsu Chowdhury"
+role = "Senior Researcher, CICERO, Oslo"
+focus = ["household-fuel", "health", "satellites"]
+does = "Co-author of the household-fuel ambient-share comparison."
+links = { brief = "https://ccapc.org.in/policy-briefs/2019/5/30/the-contribution-of-household-fuels-to-ambient-air-pollution-in-india-a-comparison-of-recent-estimates" }
+open_work = ["OW-063"]
+seen = "S"
+from = "lit/open-work-and-people.md"
+
+# ---------------------------------------------------------------- people: economists
+
+[[entry]]
+id = "anant-sudarshan"
+kind = "person"
+name = "Anant Sudarshan"
+role = "Professor of Economics, University of Warwick"
+focus = ["economics", "measurement", "policy"]
+does = "Helped write India's first CEMS standards and ran the Surat particulate emissions market, the only randomised trial in this space; co-author on the Delhi sensor papers."
+links = { papers = "https://www.anantsudarshan.com/papers/", podcast = "https://www.mercatus.org/ideasofindia/anant-sudarshan-market-solutions-air-pollution-energy-policy-and-ecological-disruption" }
+open_work = ["OW-029", "OW-038", "OW-044"]
+seen = "O"
+from = "lit/reading.md §1"
+
+[[entry]]
+id = "rohini-pande"
+kind = "person"
+name = "Rohini Pande"
+role = "Professor of Economics; Director, Economic Growth Center, Yale"
+focus = ["economics", "policy"]
+does = "Co-author of the Surat emissions-market trial and the Delhi sensor papers."
+links = { egc = "https://egc.yale.edu/news/250723/emissions-markets-reduce-air-pollution" }
+open_work = ["OW-029"]
+seen = "O"
+from = "lit/open-work-and-people.md"
+
+[[entry]]
+id = "michael-greenstone"
+kind = "person"
+name = "Michael Greenstone"
+org = "epic-uchicago"
+role = "Professor of Economics, University of Chicago; Director, EPIC"
+focus = ["economics", "health"]
+does = "The Air Quality Life Index and the Surat emissions market."
+links = { aqli = "https://aqli.epic.uchicago.edu/about/methodology/" }
+open_work = ["OW-003"]
+seen = "O"
+from = "lit/open-work-and-people.md"
+
+[[entry]]
+id = "nicholas-ryan"
+kind = "person"
+name = "Nicholas Ryan"
+role = "Associate Professor of Economics, Yale"
+focus = ["economics", "measurement"]
+does = "Co-author of the Surat emissions-market trial."
+open_work = ["OW-029"]
+seen = "O"
+from = "lit/open-work-and-people.md"
+
+[[entry]]
+id = "teevrat-garg"
+kind = "person"
+name = "Teevrat Garg"
+role = "Associate Professor of Economics, UC San Diego"
+focus = ["economics", "stubble"]
+does = "Showed rural roads pulled labour off farms and raised crop fires, with higher infant mortality downwind."
+links = { voxdev = "https://www.voxdev.org/topic/energy-environment/constructing-roads-connected-labour-markets-increased-harmful-crop-fires" }
+open_work = ["OW-028", "OW-064"]
+seen = "S"
+from = "lit/open-work-and-people.md"
+
+[[entry]]
+id = "gemma-dipoppa"
+kind = "person"
+name = "Gemma Dipoppa"
+role = "Assistant Professor of Political Science, Brown University"
+focus = ["economics", "stubble", "governance"]
+does = "With Saad Gulzar: district officials let fires rise when smoke blows to a neighbour's district. Enforcement follows incentives."
+links = { paper = "https://doi.org/10.1038/s41586-024-08046-z" }
+open_work = ["OW-057", "OW-064"]
+seen = "S"
+from = "lit/open-work-and-people.md"
+
+[[entry]]
+id = "saad-gulzar"
+kind = "person"
+name = "Saad Gulzar"
+role = "Assistant Professor of Politics and International Affairs, Princeton University"
+focus = ["economics", "stubble", "governance"]
+does = "Co-author of the cross-district fire-enforcement paper in Nature (2024)."
+links = { paper = "https://doi.org/10.1038/s41586-024-08046-z" }
+open_work = ["OW-057", "OW-064"]
+seen = "S"
+from = "lit/open-work-and-people.md"
+
+[[entry]]
+id = "maureen-cropper"
+kind = "person"
+name = "Maureen Cropper"
+role = "Distinguished University Professor of Economics, University of Maryland"
+focus = ["economics", "coal", "health"]
+does = "Cost per life saved of flue-gas desulphurisation at Indian coal plants, with Guttikunda."
+links = { paper = "https://pmc.ncbi.nlm.nih.gov/articles/PMC7473063/" }
+open_work = ["OW-026", "OW-027"]
+seen = "S"
+from = "lit/open-work-and-people.md"
+
+[[entry]]
+id = "shruti-rajagopalan"
+kind = "person"
+name = "Shruti Rajagopalan"
+role = "Senior Research Fellow, Mercatus Center"
+focus = ["economics", "stubble", "policy"]
+does = "A Coasean case for tradable crop-burning permits; hosts Ideas of India."
+links = { essay = "https://srajagopalan.substack.com/p/altruism-and-development-its-complicated" }
+open_work = ["OW-064"]
+seen = "O"
+from = "lit/reading.md §1"
+
+[[entry]]
+id = "ajay-shah"
+kind = "person"
+name = "Ajay Shah"
+role = "XKDR Forum"
+focus = ["economics", "stubble", "policy"]
+does = "Argues for repealing the 2009 subsoil-water acts, which pushed peak burning into worse November weather."
+links = { blog = "https://www.mayin.org/ajayshah/MEDIA/2020/aq.html" }
+open_work = ["OW-064"]
+seen = "S"
+from = "lit/open-work-and-people.md"
+
+# ---------------------------------------------------------------- people: funders and governance
+
+[[entry]]
+id = "santosh-harish"
+kind = "person"
+name = "Santosh Harish"
+org = "coefficient-giving"
+role = "Senior Program Officer, Air Quality, Coefficient Giving"
+focus = ["funding", "governance", "measurement"]
+does = "Leads the Air Quality Fund; argues for the scientific plumbing: inventories, repeated source apportionment, rural monitoring."
+links = { profile = "https://coefficientgiving.org/team/santosh-harish/", interview = "https://indianexpress.com/article/technology/air-pollution-india-explained-pm25-solutions-tech-interview-10654248/" }
+open_work = ["OW-044"]
+seen = "O"
+from = "lit/reading.md §3"
+
+[[entry]]
+id = "nithin-kamath"
+kind = "person"
+name = "Nithin Kamath"
+org = "rainmatter"
+role = "Zerodha; Rainmatter Foundation"
+where = "Bengaluru, India"
+focus = ["funding", "data"]
+does = "Launched an open, pan-India air-quality data platform in 2026."
+links = { blog = "https://nithinkamath.me/blog/bringing-air-quality-data-closer-to-people/" }
+seen = "S"
+from = "lit/open-work-and-people.md"
+
+[[entry]]
+id = "tom-barnes"
+kind = "person"
+name = "Tom Barnes"
+role = "Former researcher, Founders Pledge"
+focus = ["funding", "economics"]
+does = "Wrote Founders Pledge's air-pollution cause report."
+links = { report = "https://forum.effectivealtruism.org/posts/Td4nkg4v2spDgyyKL/air-pollution-founders-pledge-cause-report" }
+seen = "S"
+from = "lit/open-work-and-people.md"
+
+[[entry]]
+id = "urvashi-prasad"
+kind = "person"
+name = "Urvashi Prasad"
+org = "pavana"
+role = "Director, PAVANA; Senior Fellow, Pahlé India Foundation"
+where = "New Delhi, India"
+focus = ["health", "policy", "governance"]
+does = "Leads PAVANA and its briefs on tying the National Clean Air Programme to health outcomes."
+links = { site = "https://pahleindia.org/pavana/" }
+open_work = ["OW-044"]
+seen = "O"
+from = "lit/reading.md §9"
+
+[[entry]]
+id = "anand-iyer"
+kind = "person"
+name = "Anand Iyer"
+org = "janaagraha"
+role = "Chief Policy and Insights Officer, Janaagraha"
+where = "Bengaluru, India"
+focus = ["governance", "policy"]
+does = "Co-author of Janaagraha's study of clean-air money and city capacity in nine million-plus cities."
+links = { article = "https://citizenmatters.in/air-quality-management-is-a-governance-problem-not-just-an-environmental-one/" }
+open_work = ["OW-017", "OW-061"]
+seen = "O"
+from = "lit/reading.md §9"
+
+[[entry]]
+id = "bhargav-krishna"
+kind = "person"
+name = "Bhargav Krishna"
+role = "Convenor, Sustainable Futures Collaborative"
+focus = ["governance", "health", "policy"]
+does = "Air-quality governance and health policy."
+open_work = ["OW-044"]
+seen = "O"
+from = "lit/landscape.md B5"
+
+[[entry]]
+id = "anumita-roychowdhury"
+kind = "person"
+name = "Anumita Roychowdhury"
+org = "cse"
+role = "Executive Director, Research and Advocacy, CSE"
+focus = ["policy", "transport", "measurement"]
+does = "Leads CSE's air-quality work, including the monitoring-gap analyses."
+open_work = ["OW-049", "OW-016"]
+seen = "O"
+from = "lit/landscape.md B5"
+
+# ---------------------------------------------------------------- people: writers and builders
+
+[[entry]]
+id = "abhishek-jha"
+kind = "person"
+name = "Abhishek Jha"
+role = "Assistant Editor, Data, Hindustan Times"
+focus = ["journalism", "data"]
+does = "Took apart the claimed success of Delhi's cloud seeding against Delhi's normal afternoon dip."
+links = { article = "https://www.hindustantimes.com/india-news/how-iit-k-success-report-ignores-natural-air-patterns-101761763435637.html" }
+open_work = ["OW-033", "OW-050"]
+seen = "O"
+from = "lit/open-work-and-people.md"
+
+[[entry]]
+id = "pulkit-joshi"
+kind = "person"
+name = "Pulkit Joshi"
+role = "Postdoctoral researcher, materials science, University of Jena"
+where = "Jena, Germany"
+focus = ["journalism", "source-apportionment"]
+does = "A materials scientist who writes first-principles explainers on Delhi's winter chemistry, in the same spirit as this project's bets."
+links = { blog = "https://joshipulkit.github.io/blog/2026/delhi-winter-smog/" }
+open_work = ["OW-051"]
+seen = "O"
+from = "lit/open-work-and-people.md"
+
+[[entry]]
+id = "chetan-bhattacharji"
+kind = "person"
+name = "Chetan Bhattacharji"
+role = "Writer, What Am I Breathing; formerly NDTV"
+focus = ["journalism"]
+does = "A Substack built on interviews with India's air scientists."
+links = { substack = "https://whatamibreathing.substack.com/p/beijing-slashed-its-pollution-heres" }
+seen = "O"
+from = "lit/open-work-and-people.md"
+
+[[entry]]
+id = "akshay-deoras"
+kind = "person"
+name = "Akshay Deoras"
+role = "Senior Research Scientist, NCAS, University of Reading"
+focus = ["modelling", "journalism"]
+does = "Explains cloud-seeding physics in public."
+links = { article = "https://theprint.in/environment/delhi-govt-claims-cloud-seeding-trial-a-success-but-dont-expect-rain-just-yet-its-not-like-magic/2772199/" }
+open_work = ["OW-033"]
+seen = "O"
+from = "lit/open-work-and-people.md"
+
+[[entry]]
+id = "vonter"
+kind = "person"
+name = "Vivek Matthew (Vonter)"
+role = "Independent open-data publisher"
+where = "Bengaluru, India"
+focus = ["data"]
+does = "Keeps tidy Indian civic datasets, including 15-minute CPCB station data; this model reads his mirror."
+links = { code = "https://github.com/Vonter/india-cpcb-aqi" }
+open_work = ["OW-049", "OW-050"]
+seen = "O"
+from = "lit/open-work-and-people.md; lit/reading.md sources"
+
+[[entry]]
+id = "thejesh-gn"
+kind = "person"
+name = "Thejesh GN"
+role = "Co-founder, DataMeet Trust"
+where = "Bengaluru, India"
+focus = ["data"]
+does = "Civic-data builder; wrote an early CPCB scraper."
+links = { code = "https://github.com/thejeshgn/cpcbccr" }
+seen = "O"
+from = "lit/open-work-and-people.md"
+
+[[entry]]
+id = "himanshu-praveen"
+kind = "person"
+name = "Himanshu Praveen"
+where = "Patna, India"
+role = "Independent journalist; Mongabay-India contributor"
+focus = ["journalism"]
+does = "Reported rural Bihar's air and the dispute over AMRIT's sensor data."
+links = { article = "https://india.mongabay.com/2026/07/the-hidden-burden-of-rural-air-pollution/" }
+seen = "O"
+from = "lit/reading.md §8"

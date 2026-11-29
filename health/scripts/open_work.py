@@ -5,7 +5,8 @@
 
 Reads health/open_work.toml (the registry, edited by hand: the source of truth), checks it, and
 writes docs/open-work.md and docs/open-work.json. Never edit those two; edit the registry and run
-this again. Standard library only (it does not run the model).
+this again. Standard library only (it does not run the model). The site's /open-work/ page is
+drawn from the JSON (site/open_work_page.py), grouped by each item's `adds`.
 
 The order is by how much an item could move the ranking. The input is the latest sensitivity
 file (default health/out/rank/sensitivity_bengaluru.json, written by
@@ -49,12 +50,22 @@ RULES = ("No number enters code or data unless you read it at its source, and yo
          "or a spread shown instead of a point, is not tuning.")
 
 KINDS = ("desk lookup", "data build", "model build", "fieldwork", "review")
+# What the model gains when an item is done: key -> (heading, one line). The order is the order of
+# the groups on the site's open-work page.
+ADDS = {
+    "data": ("New data", "An input the model does not have yet."),
+    "source": ("Firmer numbers", "A number already in the model that is judged, partial or "
+                                 "second-hand, read at its source."),
+    "check": ("Checks", "Something in the model verified against its source or a published total."),
+    "experiment": ("Experiments", "An analysis whose answer is not known yet."),
+    "model": ("Model", "A new curve or measure."),
+}
 SIZES = ("one sitting", "bigger")
 WEAKNESS = ("placeholder", "R", "S", "receptor_fallback", "judgement", "partial_cost", "none")   # weakest first
 WEAKNESS_WORDS = {"placeholder": "placeholder", "R": "[R] recalled", "S": "[S] seen in a summary",
                   "receptor_fallback": "receptor fallback",
                   "judgement": "judgement", "partial_cost": "partial cost", "none": "none flagged"}
-REQUIRED = ("id", "title", "kind", "size", "weakness", "question", "read_at", "lands_in",
+REQUIRED = ("id", "title", "kind", "adds", "size", "weakness", "question", "read_at", "lands_in",
             "lands_field", "check", "affects", "origin")
 STRINGS = ("title", "question", "read_at", "lands_field", "check")
 ID_RE = re.compile(r"^OW-\d{3}$")
@@ -109,7 +120,8 @@ def validate(items: list[dict], repo: Path = REPO) -> list[str]:
         elif it["id"] in seen:
             problems.append(f"duplicate id {it['id']}")
         seen.add(str(it.get("id")))
-        for key, allowed in (("kind", KINDS), ("size", SIZES), ("weakness", WEAKNESS)):
+        for key, allowed in (("kind", KINDS), ("adds", tuple(ADDS)), ("size", SIZES),
+                             ("weakness", WEAKNESS)):
             if key in it and it[key] not in allowed:
                 problems.append(f"{name}: {key} {it[key]!r} is not one of {', '.join(allowed)}")
         if it.get("status", "open") not in ("open", "done"):
@@ -298,11 +310,13 @@ def render_md(ordered: list[dict], desc: dict | None, repo: Path = REPO) -> str:
          "## How this list is ordered", ""]
     L += _header(desc)
     L += ["", f"{len(ordered)} open items. Kinds: desk lookup, data build, model build, fieldwork, "
-          "review. Size: one sitting, or bigger.", "", "## Items", ""]
+          "review. Adds: " + ", ".join(v[0].lower() for v in ADDS.values()) + ". Size: one sitting, "
+          "or bigger.", "", "## Items", ""]
     for e in ordered:
         p = e["priority"]
         L += [f"### {e['id']}: {e['title']}", "",
               f"- Kind: {e['kind']}",
+              f"- Adds: {ADDS[e['adds']][0].lower()}",
               f"- Size: {e['size']}",
               f"- Question: {e['question']}",
               f"- Where to read it: {e['read_at']}",
@@ -322,6 +336,7 @@ def render_json(ordered: list[dict], desc: dict | None, repo: Path = REPO,
                           "then evidence weakness, then size" if desc else
                           "evidence weakness, then size (no sensitivity file)"),
            "sensitivity": desc,
+           "adds": {k: {"label": v[0], "what": v[1]} for k, v in ADDS.items()},
            "closed": closed or [],
            "items": ordered}
     return json.dumps(doc, indent=2, ensure_ascii=False) + "\n"
