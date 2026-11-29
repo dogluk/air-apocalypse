@@ -18,7 +18,7 @@
 #   seen       O = read at source, S = seen in a search result, R = recalled, unchecked
 #   from       where in this repo the entry was found
 #
-# To be removed from this list, open an issue or email the address on airhealth.dev.
+# To be removed from this list, open an issue on the repository.
 
 # ---------------------------------------------------------------- funders
 
@@ -39,10 +39,10 @@ kind = "funder"
 name = "EPIC Air Quality Fund"
 org = "epic-uchicago"
 focus = ["funding", "measurement", "data"]
-does = "Small grants for open PM2.5 monitors in countries with little public monitoring; seeded by Open Philanthropy."
-links = { site = "https://epic.uchicago.edu/news/new-1-5-million-fund-aims-to-expand-access-to-air-quality-data-to-1-billion-people-by-2030/" }
-seen = "S"
-from = "lit/landscape.md B4"
+does = "Awards of about $50,000 (low-cost sensors) to $75,000 (reference grade) over 18 months, renewable twice, to in-country groups where one monitoring effort can move national policy. All data must be fully open. Seeded by Open Philanthropy."
+links = { site = "https://aqfund.epic.uchicago.edu/", how_it_funds = "https://aqfund.epic.uchicago.edu/about/how-we-fund/", call = "https://aqfund.epic.uchicago.edu/call-for-proposals/" }
+seen = "O"
+from = "lit/landscape.md B4; lit/reading.md §3"
 
 [[entry]]
 id = "clean-air-fund"
@@ -244,6 +244,18 @@ links = { brief = "https://ccapc.org.in/policy-briefs/2019/5/30/the-contribution
 open_work = ["OW-063", "OW-020"]
 seen = "S"
 from = "lit/open-work-and-people.md"
+
+[[entry]]
+id = "pavana"
+kind = "lab"
+name = "PAVANA, Pahlé India Foundation"
+where = "New Delhi, India"
+focus = ["health", "policy", "governance", "economics"]
+does = "Centre for Air Pollution and Environmental Health at a Delhi policy think tank. Synthesises India's own health evidence, costs interventions by sector, and has asked CPCB to move the clean-air programme's metric from PM10 to population-weighted PM2.5 and link it to health records."
+links = { site = "https://pahleindia.org/pavana/", brief = "https://pahleindia.org/wp-content/uploads/2026/07/PAVANA_Policy-Brief_CPCB.pdf" }
+open_work = ["OW-044", "OW-049"]
+seen = "O"
+from = "lit/reading.md §9"
 
 # ---------------------------------------------------------------- organisations
 
@@ -920,6 +932,20 @@ does = "Wrote Founders Pledge's air-pollution cause report."
 links = { report = "https://forum.effectivealtruism.org/posts/Td4nkg4v2spDgyyKL/air-pollution-founders-pledge-cause-report" }
 seen = "S"
 from = "lit/open-work-and-people.md"
+
+[[entry]]
+id = "urvashi-prasad"
+kind = "person"
+name = "Urvashi Prasad"
+org = "pavana"
+role = "Director, PAVANA; Senior Fellow, Pahlé India Foundation"
+where = "New Delhi, India"
+focus = ["health", "policy", "governance"]
+does = "Leads PAVANA and its briefs on tying the National Clean Air Programme to health outcomes."
+links = { site = "https://pahleindia.org/pavana/" }
+open_work = ["OW-044"]
+seen = "O"
+from = "lit/reading.md §9"
 
 [[entry]]
 id = "anand-iyer"

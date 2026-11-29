@@ -62,6 +62,11 @@ space with a randomised trial behind it.
   vehicles emitting **nearly 10×** assumed limits and led the Supreme Court to order a
   pilot; a Stanford/icddr,b zigzag-kiln operations programme in Bangladesh. His line: the
   opportunity is "using what already exists far more effectively".
+- **[EPIC Air Quality Fund: how we fund](https://aqfund.epic.uchicago.edu/about/how-we-fund/)** —
+  the small-grant model Coefficient seeded. Awards of roughly **$50,000** (low-cost sensors) to
+  **$75,000** (reference grade) over 18 months, renewable twice; in-country groups only;
+  grantees own the data and it must be fully open; no cap on overheads, no required spend on
+  hardware. Their claim: the open-data condition has changed sensor makers' data policies.
 - **[Cool things our grantees accomplished in 2025](https://coefficientgiving.org/research/cool-things-our-global-health-wellbeing-grantees-accomplished-in-2025/)** —
   the EPIC Air Quality Data Gaps Fund's small monitoring grants preceded new law or action
   plans in Ghana, the Gambia and Nigeria; bridge funding kept CEEW's air team going after
@@ -172,6 +177,17 @@ Read this before trusting any Indian AQI number, including ours.
   body with authority, no credible city data tied to sources, thin ULB capacity, no state
   plan for sources beyond city limits. Fix proposed: city Clean Air Cells with ring-fenced
   funds. Figures trace to the [CPCB NCAP monitoring committee note, 29 Aug 2025](https://prana.cpcb.gov.in/ncapDashboard/download_public_portal_file/Monitoring_Committee_Meeting-29th_August_2025_1758609505105813.pdf).
+- **[Realizing NCAP's Health Promise](https://pahleindia.org/wp-content/uploads/2026/07/PAVANA_Policy-Brief_CPCB.pdf)** —
+  PAVANA (Pahlé India Foundation), June 2026; one of a set written agency by agency (CPCB,
+  state boards, health ministry, ICMR). After six years, **108 of 130** programme cities
+  still miss the PM10 standard; 103 improved on the 2017–18 baseline but only 22 conform.
+  The programme's targets are pegged to PM10, not PM2.5, and none of CPCB's systems is
+  linked to any health dataset. Four asks: make PM2.5 the metric, publish
+  population-weighted exposure by city, cross-check monitors against INSAT-3D, and share
+  district PM2.5 with the health ministry. Also a compact table of Indian cohort evidence,
+  and two admissions that matter for any risk curve applied to India: no Indian
+  prospective cohort links ambient PM2.5 to COPD incidence, and the Million Death Study
+  found a null-to-weak association for ischaemic heart disease.
 
 ## Sources we use
 
