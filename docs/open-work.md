@@ -12,13 +12,14 @@ Say in your write-up what you read and what you could not check. [AGENTS.md](../
 
 Order: by the noise-robust count of curves whose top 5 changes when the inputs an item touches are moved (largest over those inputs; a noise-robust curve is one where a measure outside the swaps of the other random seeds that run made (3 other seeds in this run) enters or leaves and moves further than those seeds move it), taken from the sensitivity run for Bengaluru generated 2026-11-28 (file: `health/out/rank/sensitivity_bengaluru.json`). The run may be stale: re-run it after the library or data change, then regenerate this list. Ties go to the weaker evidence, then the smaller item. Items that touch nothing in that city's run count as 0.
 
-63 open items. Kinds: desk lookup, data build, model build, fieldwork, review. Size: one sitting, or bigger.
+63 open items. Kinds: desk lookup, data build, model build, fieldwork, review. Adds: new data, firmer numbers, checks, experiments, model. Size: one sitting, or bigger.
 
 ## Items
 
 ### OW-025: A stubble receptor table by receiving district for Punjab and Haryana fires alone
 
 - Kind: data build
+- Adds: new data
 - Size: bigger
 - Question: What is the change in each receiving district's PM2.5 when Punjab and Haryana crop fires are removed (Lan et al. 2022's forward runs, or a tagged GEOS-Chem or WRF-Chem run), instead of McDuffie's all-origins crop-burning field that is about 14 times smaller than Lan's national figure and reaches Bengaluru?
 - Where to read it: Lan et al. 2022, Nat Commun 13:6537: ask the authors for the 23 forward-run difference fields (0.5 x 0.625 degrees); Kulkarni et al. 2020, ES&T 54: 4790 (paywalled) for a tagged run. All twelve Supplementary files give source-state tables only.
@@ -32,6 +33,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-028: What the Happy Seeder subsidy did to burning
 
 - Kind: desk lookup
+- Adds: firmer numbers
 - Size: bigger
 - Question: What share of the Happy Seeder area would otherwise have burned (the file takes a quarter to three quarters), and what are the per-hectare costs of the Happy Seeder against burning (Shyamsundar et al. 2019, Science 365: 536)?
 - Where to read it: Shyamsundar et al. 2019 (UC eScholarship copy returned 403; Science paywalled); an evaluation of the CRM scheme against district fire counts and machines delivered.
@@ -45,6 +47,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-064: Odds that up-front stubble payments scale statewide
 
 - Kind: desk lookup
+- Adds: firmer numbers
 - Size: bigger
 - Question: Beyond the one-season randomised trial, what is known about how an up-front payment contract performs when run for every paddy farmer?
 - Where to read it: Follow-up and scale-up reports on the Punjab trial; Punjab government pilots of payments for not burning.
@@ -58,6 +61,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-053: Happy Seeder: farmers' share of the machine price and the rent they pay
 
 - Kind: desk lookup
+- Adds: firmer numbers
 - Size: one sitting
 - Question: What share of a Happy Seeder's price do farmers pay (a half, or a fifth) and what rent do they pay to use one?
 - Where to read it: Punjab Agriculture Department's CRM scheme guidelines and the Government of Punjab's 2023 action plan.
@@ -71,6 +75,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-057: Stubble payments: the cost of the agency that would run the scheme statewide
 
 - Kind: desk lookup
+- Adds: firmer numbers
 - Size: one sitting
 - Question: What would a state agency enrolling millions of paddy plots and checking them cost per plot or per year (the up-front contract trial counts payments and field checks only)?
 - Where to read it: The documents of the randomised up-front payment trial cited in the measure file; Punjab Agriculture Department staffing and budget for the CRM scheme as a comparator.
@@ -84,6 +89,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-058: Bengaluru-specific effect of road paving, sweeping and construction controls
 
 - Kind: desk lookup
+- Adds: firmer numbers
 - Size: bigger
 - Question: What effect on PM2.5 have paving, vacuum sweeping and construction controls had in Bengaluru or another Indian city, so TERI's Delhi-NCR effect need not be borrowed (evidence_from)?
 - Where to read it: Evaluations of road-dust measures in Indian cities (CSTEP, IIT, CPCB NCAP reports); TERI 2021 is the NCR source now.
@@ -97,6 +103,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-065: Odds that road paving holds: how long the gain lasts
 
 - Kind: desk lookup
+- Adds: firmer numbers
 - Size: bigger
 - Question: How long does the dust cut from paved road edges last in Indian cities before edges are dug up or left unrepaired?
 - Where to read it: Evaluations of road-edge paving (TERI 2021 NCR; CSTEP; Delhi PWD reports).
@@ -110,6 +117,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-040: Road dust against construction dust per city, and each city's road length and contracts
 
 - Kind: data build
+- Adds: new data
 - Size: bigger
 - Question: How does each city's dust split into road dust and construction, and what are its arterial road length, sweeping contract and enforcement budget?
 - Where to read it: City emission inventories that split dust; municipal budgets and contracts. The causes table has one dust share; TERI's NCR prices per square metre transfer.
@@ -123,6 +131,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-026: Cropper et al. 2021 gridded data release for coal power plants
 
 - Kind: data build
+- Adds: new data
 - Size: bigger
 - Question: What is each district's PM2.5 change from the 2018 coal plants in the CAMx difference field (0.25 degrees) of the Cropper et al. 2021 data release, instead of the state figure every district takes now (SI Table S2)?
 - Where to read it: openICPSR project 130404 (doi 10.3886/E130404V1): needs a free login and a browser (Cloudflare check blocks scripts); average the field to districts with scripts/build_receptor.py's pixels.
@@ -136,6 +145,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-012: Kulkarni et al. 2020: year simulated and figure behind the 20%
 
 - Kind: desk lookup
+- Adds: firmer numbers
 - Size: one sitting
 - Question: Which year did Kulkarni et al. 2020 (ES&T 54(8): 4790) simulate, and in which table or figure is the 20% stubble share?
 - Where to read it: ACS full text (paywalled); the 20% is read from the abstract only. Lead: institutional access or the authors' preprint.
@@ -149,6 +159,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-013: Lok Sabha answer of 10 March 2025: Delhi stubble shares 2020-24
 
 - Kind: desk lookup
+- Adds: firmer numbers
 - Size: one sitting
 - Question: Does the Lok Sabha written answer of 10 March 2025 give DSS season means of 13, 13, 9, 11 and 10.6% for 2020-24, as the Times of India reported?
 - Where to read it: The answer text on sansad.in, loksabhadocs.nic.in or eparlib.nic.in (searches there returned only unrelated PIB releases); the press values are in MISSING.md, Leads to confirm.
@@ -162,6 +173,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-014: Nagar and Sharma 2022: Delhi and Kanpur stubble shares
 
 - Kind: desk lookup
+- Adds: firmer numbers
 - Size: one sitting
 - Question: What share of PM2.5 does Nagar and Sharma 2022 (Urban Climate 41: 101084) attribute to crop-residue burning in Delhi and in Kanpur, and for which months?
 - Where to read it: ScienceDirect, doi 10.1016/j.uclim.2022.101084 (no abstract returned to the tools used); the press gives Delhi 31% and Kanpur 21% (Hindustan Times, 19 Jan 2022). Read the paper's table.
@@ -175,6 +187,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-017: Cost of door-to-door waste collection for Bengaluru, from a primary
 
 - Kind: desk lookup
+- Adds: firmer numbers
 - Size: one sitting
 - Question: What do the GBA/BSWML budget book or tender estimates say the added yearly cost of collection reaching every household is, and what share of households lack door-to-door collection?
 - Where to read it: GBA (formerly BBMP) budget, solid-waste line; BSWML tender documents. Now newspaper reports of officials (New Indian Express 30 Oct 2026; The Hindu 29 and 13 March 2025).
@@ -188,6 +201,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-021: IIT Bombay's final report on the Connaught Place smog tower
 
 - Kind: desk lookup
+- Adds: firmer numbers
 - Size: one sitting
 - Question: What cut in PM2.5 by distance and direction, and what yearly operating cost, does the IIT Bombay final report (30 Sept 2023) give for the tower?
 - Where to read it: The report to DPCC (or the Supreme Court record). Now the Indian Express (26 Oct 2023) and Hindustan Times (10 Nov 2023) accounts: 12-18% within 500 m.
@@ -201,6 +215,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-033: IIT Kanpur's report on the October 2025 Delhi cloud-seeding trials
 
 - Kind: desk lookup
+- Adds: firmer numbers
 - Size: one sitting
 - Question: What does the trial report submitted to the Delhi Environment Department give for the PM2.5 change, the area covered, and the cost of a winter's seeding?
 - Where to read it: The report to Delhi's Environment Department, or the parliamentary answers on its cost. Every number is now press (Hindustan Times, India Today, Indian Express, 28-30 Oct 2025).
@@ -214,6 +229,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-018: Compliance cost of construction-dust controls in Bengaluru
 
 - Kind: desk lookup
+- Adds: firmer numbers
 - Size: bigger
 - Question: What is the area under active construction in Bengaluru, and what floor-area ratio and dust-only mitigation cost apply (the high end rests on a FAR seen only in a snippet)?
 - Where to read it: RERA Karnataka or building-permission data for area under construction; Karnataka SEIAA clearance PDF File SEIAA 123 CON 2025, p. 5 (open it; only a search snippet was seen).
@@ -227,6 +243,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-027: A power-plant-only gridded field in place of McDuffie's coal energy sector
 
 - Kind: data build
+- Adds: new data
 - Size: bigger
 - Question: What is the district PM2.5 change from a power-plant-only zero-out run, since McDuffie's ENEcoal also holds fuel production and transformation?
 - Where to read it: Lead: a GBD MAPS India run (local-only here) or another published power-only zero-out; no source chosen yet.
@@ -240,6 +257,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-019: Lower ends of CSTEP's under-1-crore costs
 
 - Kind: desk lookup
+- Adds: firmer numbers
 - Size: one sitting
 - Question: What does enforcement of dust rules and of the waste-burning ban actually cost the city government per year, so Rs 0.1 crore need not stand as a judged low end?
 - Where to read it: BBMP/GBA, Karnataka State Pollution Control Board or CSTEP's own working notes for Table 5.11 (printed p. 93 gives only the upper bound, under 1 crore).
@@ -253,6 +271,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-022: Bengaluru school enrolment and classrooms from UDISE+ school files
 
 - Kind: data build
+- Adds: new data
 - Size: one sitting
 - Question: What is the total enrolment and the number of classrooms across Bengaluru Urban North and South schools in UDISE+ 2024-25?
 - Where to read it: OpenCity dataset bengaluru-urban-udise-2024-25 (https://data.opencity.in/dataset/bengaluru-urban-udise-2024-25): columns enrolment and total_class_rooms. The site's bot check blocked every download tried; use a browser.
@@ -266,6 +285,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-023: Sustained mask wear among people given free N95s
 
 - Kind: desk lookup
+- Adds: firmer numbers
 - Size: one sitting
 - Question: In an Indian or Chinese study of people given masks free during pollution episodes, what share wore them every time they went out, by wear diary or sensor?
 - Where to read it: Lead: trials with wear diaries or sensors (not one-off surveys); search PubMed for mask adherence in pollution-episode trials.
@@ -279,6 +299,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-032: Amritsar: industry's PM2.5 by fuel, and what UNDP's cost includes
 
 - Kind: desk lookup
+- Adds: firmer numbers
 - Size: bigger
 - Question: How much of Amritsar's industrial PM2.5 is fuel smoke against process dust (the 50% low cut is a judgement), and does UNDP's INR 248.6 million include the higher gas bill?
 - Where to read it: UNDP 2025 literature-and-cost review (available upon request); Punjab Pollution Control Board's count of solid-fuel units in Amritsar with their fuel use. TERI 2021 Table 26 for NCR.
@@ -292,6 +313,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-059: Old vehicle retirement: the share of a city's fleet that is old and registered there
 
 - Kind: desk lookup
+- Adds: firmer numbers
 - Size: bigger
 - Question: What share of a city's vehicle PM comes from vehicles old enough to scrap and registered in the city, so the Delhi-NCR figure need not be borrowed?
 - Where to read it: VAHAN registrations by age and city; city emission inventories by vehicle age.
@@ -305,6 +327,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-060: Purifier effect in Indian homes and classrooms (not Dhaka or Delhi alone)
 
 - Kind: desk lookup
+- Adds: firmer numbers
 - Size: bigger
 - Question: How many hours a day and what cut in breathed PM2.5 do purifiers give in Indian homes and schools in trials outside Delhi and Dhaka?
 - Where to read it: Indian field trials of purifiers, with the hours of use and the indoor reduction.
@@ -318,6 +341,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-061: Odds that the waste-burning ban works: what comparable programmes delivered
 
 - Kind: desk lookup
+- Adds: firmer numbers
 - Size: bigger
 - Question: In Indian or comparable cities that paired a burning ban with door-to-door collection, what share cut open burning, and by how much?
 - Where to read it: Evaluations of Solid Waste Management Rules 2016 enforcement; city audits (CAG, CPCB); the ban has existed since 2016 and burning continues.
@@ -331,6 +355,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-062: Odds that construction-dust enforcement works: what comparable programmes delivered
 
 - Kind: desk lookup
+- Adds: firmer numbers
 - Size: bigger
 - Question: Where dust rules for construction sites (barriers, sprinkling, covering) have been enforced in Indian cities, how much did site dust fall, and how often were the rules followed?
 - Where to read it: CPCB and DPCC audits of construction sites; Delhi's anti-dust campaign reports; TERI 2021.
@@ -344,6 +369,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-063: Odds that LPG refill subsidies displace wood: what the evidence shows
 
 - Kind: desk lookup
+- Adds: firmer numbers
 - Size: bigger
 - Question: In India, what share of households given LPG or refill support stopped cooking on wood, and for how long?
 - Where to read it: Evaluations of the national LPG connection scheme and refill subsidies (Vital Strategies 2024 is one lead; see OW-020).
@@ -357,6 +383,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-029: Surat emissions market: plants covered now, and the regulator's running cost
 
 - Kind: desk lookup
+- Adds: firmer numbers
 - Size: one sitting
 - Question: How many of the 906 solid-fuel plants does the Surat market cover now, and what does GPCB spend to run it (staff, trading platform)?
 - Where to read it: GPCB scheme documents or annual report on the Surat market (number of plants, budget). Greenstone et al. 2025 (QJE) trialled 162 of 318 plants in 2019-21.
@@ -370,6 +397,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-054: Home purifiers: electricity, hand-out cost and monitor cost
 
 - Kind: desk lookup
+- Adds: firmer numbers
 - Size: one sitting
 - Question: What do electricity, running a hand-out and the air-quality monitor (assumed at the upper end of use) add per household for home purifiers?
 - Where to read it: Trial cost tables for the purifier field studies already cited in the file; the electricity tariff.
@@ -383,6 +411,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-055: Masks: cost of handing them out and showing people how to fit them
 
 - Kind: desk lookup
+- Adds: firmer numbers
 - Size: one sitting
 - Question: What does distribution and fit training cost per person for a mask programme?
 - Where to read it: Mask trials and municipal programme costs; find a cost line, not a mask price.
@@ -396,6 +425,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-056: School purifiers: electricity, installation, upkeep and second machines
 
 - Kind: desk lookup
+- Adds: firmer numbers
 - Size: one sitting
 - Question: What do electricity, installation, staff time for filters and a second machine in larger classrooms add per classroom?
 - Where to read it: The Delhi Kendriya Vidyalaya trial and other school purifier programme costs; UDISE+ classroom areas (see OW-022).
@@ -409,6 +439,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-002: Check GEMM NCD+LRI rows against the PNAS SI table
 
 - Kind: review
+- Adds: checks
 - Size: one sitting
 - Question: Do the twelve rows in curves_gemm_ncd_lri.csv match the SI appendix table of the GEMM paper (PNAS)?
 - Where to read it: PNAS SI appendix (pnas.org returned 403; PMC and Europe PMC gave a browser check): open in a real browser and compare against the DataGEMM calculator values now used.
@@ -422,6 +453,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-003: Published interval for the AQLI coefficient
 
 - Kind: desk lookup
+- Adds: firmer numbers
 - Size: one sitting
 - Question: What interval does Ebenstein et al. 2017 (PNAS 114: 10384) give for its PM10 estimate, and how does AQLI's PM10-to-PM2.5 conversion carry it to the 0.98 years per 10 ug/m3?
 - Where to read it: Ebenstein et al. 2017, PNAS 114: 10384-89 (the estimate and its standard error); AQLI methodology page for the conversion.
@@ -435,6 +467,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-006: GBD 2023 risk-curve information sheet
 
 - Kind: review
+- Adds: checks
 - Size: one sitting
 - Question: Does IHME's GBD 2023 air pollution information sheet confirm that the 2025-dated relative-risk files are on the ln RR scale?
 - Where to read it: GHDx record 594794, IHME_GBD_2023_AIR_POLLUTION_1990_2023_INFO_SHEET_Y2025M12D15.PDF (behind IHME's login).
@@ -448,6 +481,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-007: GBD all-cause deaths for the same 32 locations
 
 - Kind: data build
+- Adds: new data
 - Size: one sitting
 - Question: What are GBD's all-cause death counts for the 32 locations, ages and years of Part B?
 - Where to read it: GBD Results tool: Cause of death or injury, Deaths, Number, cause All causes, same locations, ages and years as Part B (IHME terms: the file stays in data_local).
@@ -461,6 +495,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-009: Chennai source apportionment: final IIT Madras report
 
 - Kind: desk lookup
+- Adds: new data
 - Size: one sitting
 - Question: Does the final IIT Madras report for TNPCB/GCC print PM2.5 source-apportionment shares for Chennai?
 - Where to read it: Chennai Corporation / TNPCB: final report of IIT Madras (the interim report, 29 pages, prints no shares). Lead: NCAP city action plan pages.
@@ -474,6 +509,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-010: Ahmedabad PM2.5 source split
 
 - Kind: desk lookup
+- Adds: new data
 - Size: one sitting
 - Question: Is there a PM2.5 (not unsized PM or PM10) source split for Ahmedabad from GEMI or the NCAP final report?
 - Where to read it: GEMI report of 5 Nov 2020 (PRANA file Ahmedabad.pdf, Table 5.1.1 is an emission-inventory split of unsized PM); lead: the NCAP final report or a later GEMI study.
@@ -487,6 +523,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-011: Biswal et al. 2025 Fig. 3: which cities lie in which stubble region
 
 - Kind: fieldwork
+- Adds: new data
 - Size: one sitting
 - Question: In Fig. 3 of Biswal et al. 2025, does Ludhiana, Amritsar or Chandigarh fall inside North Punjab, Southwest Punjab, Central Haryana or Delhi-NCR?
 - Where to read it: doi 10.1039/d5ea00052a, Fig. 3 (the region map) on the RSC site, and Table S2 in its supplement. The publisher blocks scripts (HTTP 403); a person must open it in a browser.
@@ -500,6 +537,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-020: LPG refill subsidy: cost per household from Vital Strategies 2024
 
 - Kind: desk lookup
+- Adds: new data
 - Size: one sitting
 - Question: What cost per household does Vital Strategies (2024), Accelerating the health benefits of scaling clean household energy in India, give for LPG refill subsidies, and does it agree with CSTEP's Bengaluru figures?
 - Where to read it: Vital Strategies 2024 PDF (not opened this session): the cost table or annex for LPG refill subsidy per household and per DALY.
@@ -513,6 +551,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-024: Age split of Bengaluru's outdoor workers
 
 - Kind: data build
+- Adds: new data
 - Size: one sitting
 - Question: What are the ages of Bengaluru's outdoor workers (PLFS tables by age and occupation), so n95_winter can name the group it covers?
 - Where to read it: PLFS annual report tables by age and occupation for Karnataka urban; read the table and page.
@@ -526,6 +565,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-043: Write one new intervention file with its size and cost read at source
 
 - Kind: model build
+- Adds: model
 - Size: one sitting
 - Question: Which real measure (not yet in the library) has a size and a cost that can be read at a source, and what do the airhealth rank tables say about it?
 - Where to read it: Any programme document or evaluation; start from health/interventions/library/_template.toml.
@@ -539,6 +579,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-047: G2: are forecast AQI series for GRAP archived?
 
 - Kind: desk lookup
+- Adds: new data
 - Size: one sitting
 - Question: Is the AQI forecast that triggers GRAP stages (Stage I at 201, II at 301, III at 401, IV at 450) archived publicly for any past winter?
 - Where to read it: CAQM orders and CPCB or IITM forecast archives; the lit/gaps.md G2 note says to check this before committing.
@@ -552,6 +593,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-048: G3: a boundary-layer height source that contains aerosol feedback
 
 - Kind: desk lookup
+- Adds: new data
 - Size: one sitting
 - Question: Is there ceilometer or radiosonde boundary-layer height (IMD launches twice daily from Delhi) for the ten Diwali cities, since ERA5 does not represent aerosol-radiation feedback?
 - Where to read it: IMD radiosonde archives; ceilometer networks; the lit/gaps.md G3 note says to resolve this before starting.
@@ -565,6 +607,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-001: Burnett et al. 2022 Fusion curve parameters
 
 - Kind: desk lookup
+- Adds: model
 - Size: bigger
 - Question: What are the Fusion parameters (theta, alpha, mu, nu, age terms) for IHD, stroke, COPD, lung cancer, LRI and type 2 diabetes?
 - Where to read it: Burnett RT et al. 2022, Environ Res 204: 112245, doi 10.1016/j.envres.2021.112245: the parameter tables of the full text (the PDF did not return text to the tools used).
@@ -578,6 +621,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-004: City populations after Census 2011
 
 - Kind: data build
+- Adds: new data
 - Size: bigger
 - Question: Is there an official population for each of the 50 urban agglomerations after 2011, or a state-urban-growth scaling that can be labelled as a model?
 - Where to read it: Lead: the Technical Group's urban projection tables (state urban growth since 2011); UN World Urbanization Prospects (not an Indian official source). No official city figure found yet.
@@ -591,6 +635,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-005: Cause shares for ages 25-29
 
 - Kind: data build
+- Adds: new data
 - Size: bigger
 - Question: How do deaths from NCD and LRI split inside ages 15-29, so the 25-29 band stops taking the all-15-29 share (the tool's 25-29 deaths are 0.64 of GBD 2015's)?
 - Where to read it: Lead: the Million Death Study or IHME cause-by-age data; no SRS table splits 15-29 further.
@@ -604,6 +649,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-008: Reproduce GBD 2023's 969,726 India deaths from outdoor PM2.5
 
 - Kind: model build
+- Adds: checks
 - Size: bigger
 - Question: How much of the gap between GBD's 969,726 and the tool's 1.61 million on GBD's own curve, map and year does GBD's split of one PM2.5 risk between outdoor air and cooking smoke explain?
 - Where to read it: GHDx record 594794, Household Air Pollution Estimates [CSV] (no login for that file); GBD 2023 risk-factor appendix for the split method.
@@ -617,6 +663,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-015: Unsized PM dispersion results (Mumbai, Maharashtra, Hyderabad, Bengaluru reports)
 
 - Kind: desk lookup
+- Adds: new data
 - Size: bigger
 - Question: Do the Mumbai (Table 7.1 col. C), Maharashtra, Hyderabad and Bengaluru dispersion results state a PM size, so they can be tabulated as PM2.5?
 - Where to read it: The four city reports (NEERI/IIT Bombay, IIT Hyderabad, CSTEP): the model-setup chapters for the pollutant and size cut.
@@ -630,6 +677,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-016: Buses' own share of Bengaluru's transport PM2.5
 
 - Kind: desk lookup
+- Adds: new data
 - Size: bigger
 - Question: What share of Bengaluru's transport PM2.5 do buses alone emit (BMTC fleet x km x emission factor), so the NCR cut (23%) need not be borrowed?
 - Where to read it: Lead: APnA gridded inventory files on Zenodo (Bengaluru), an ICCT or CSTEP bus study. CSTEP 2022 Sec. 3.2.2.8 lumps buses with trucks (56.5%).
@@ -643,6 +691,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-030: Patna: how many brick kilns are already zig-zag
 
 - Kind: desk lookup
+- Adds: new data
 - Size: bigger
 - Question: How many of the 300 kilns in Patna's airshed are already zig-zag?
 - Where to read it: Bihar State Pollution Control Board's kiln register, or a satellite count of zig-zag against fixed-chimney kilns (kiln shapes are visible in imagery). APnA 2017 gives 300 kilns, 9.3% of PM2.5.
@@ -656,6 +705,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-031: A practices-only brick kiln measure (Brooks et al. 2025)
 
 - Kind: model build
+- Adds: model
 - Size: bigger
 - Question: What cut in PM and what cost does a change to how kilns are fired give in Brooks et al. 2025 (Science, doi 10.1126/science.adr7394, a Bangladesh trial), and is it cheaper per life-year than conversion?
 - Where to read it: Brooks N et al. 2025, Science, doi 10.1126/science.adr7394: results and cost tables.
@@ -669,6 +719,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-036: Diesel generator capacity (kVA) per city
 
 - Kind: data build
+- Adds: new data
 - Size: bigger
 - Question: What is each city's installed DG-set capacity in kVA, from a city emission inventory or the state board's consent register?
 - Where to read it: City emission inventories (CSTEP-style) or state pollution control board consent registers. The cut (CPCB's 70%) and the price per kVA (Haryana 2026) already transfer; only the 2,801,180 kVA is Bengaluru's.
@@ -682,6 +733,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-037: Brick kilns per city airshed
 
 - Kind: data build
+- Adds: new data
 - Size: bigger
 - Question: How many brick kilns lie in each other city's airshed, and how many are already zig-zag?
 - Where to read it: Kiln counts in the other APnA city reports, or a satellite kiln count.
@@ -695,6 +747,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-038: Solid-fuel industrial plants per city (emissions market and fuel switch)
 
 - Kind: data build
+- Adds: new data
 - Size: bigger
 - Question: How many solid- and liquid-fuel industrial plants does each city have, from the state boards' consent records, and what does switching one to gas cost per plant or per tonne of fuel?
 - Where to read it: State pollution control board consent records; TERI 2021 Table 26 gives NCR totals only; UNDP 2025 Table 2 is one total for Amritsar.
@@ -708,6 +761,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-039: Bus fleets, two- and three-wheeler shares and fleets per city
 
 - Kind: data build
+- Adds: new data
 - Size: bigger
 - Question: What is each city's bus fleet, the bus and two/three-wheeler share of its transport PM, and its registrations, and what national e-bus price (central tenders) replaces CSTEP's Bengaluru plan?
 - Where to read it: City bus undertakings' fleet counts; city emission inventories split by vehicle type; VAHAN registrations; central e-bus tender prices.
@@ -721,6 +775,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-041: LPG and waste-burning cuts and costs not tied to one Bengaluru plan
 
 - Kind: desk lookup
+- Adds: new data
 - Size: bigger
 - Question: What does an evaluation of LPG refill subsidies say about the effect on wood burning, with a cost per household, and how many households per city cook on wood (Census 2011 houselisting)? What is a per-tonne or per-household cost of full waste collection not tied to one plan?
 - Where to read it: An LPG refill-subsidy evaluation (Vital Strategies 2024 is one lead); Census 2011 houselisting tables, fuel used for cooking, per city; municipal waste budgets.
@@ -734,6 +789,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-042: Urban work participation, monthly shape and density per city (masks, smog tower, schools)
 
 - Kind: data build
+- Adds: new data
 - Size: bigger
 - Question: What are each city's urban work participation (Census 2011 PCA), dirtiest months, population density around a site, share of children in school and pupil-teacher ratio (UDISE+ 2023-24 Tables 2.2 and 5.1)?
 - Where to read it: Census 2011 Primary Census Abstract and district handbooks; UDISE+ 2023-24 state tables or district files; airhealth.months for the monthly shape.
@@ -747,6 +803,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-044: Specialist review of the method and its unreviewed calls
 
 - Kind: review
+- Adds: checks
 - Size: bigger
 - Question: Does an air pollution epidemiologist agree with the modelling calls listed under Known limitations in health/README.md and at the end of docs/STATUS.md (curves stretched past their evidence, share-times-cut, the lag, the odds)?
 - Where to read it: health/README.md, Known limitations; docs/STATUS.md, list of unreviewed calls; docs/specs/2026-11-12-intervention-ranking-design.md.
@@ -760,6 +817,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-045: G1: table of firecracker bans by state and year
 
 - Kind: data build
+- Adds: new data
 - Size: bigger
 - Question: Which state had which firecracker regime (outright ban, green crackers only, no ban) in which Diwali from 2014 to 2024, and what enforcement was reported?
 - Where to read it: Supreme Court orders (2017, 2018, 2020, 2021), NGT orders and state notifications; read the order and paragraph for each state-year.
@@ -773,6 +831,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-046: G1: difference-in-differences on the firecracker bans, PM2.5 and SO2
 
 - Kind: model build
+- Adds: experiments
 - Size: bigger
 - Question: Did the Diwali effect in trend_cityyear.csv fall where and when bans came in, and does the SO2 signature weaken too (the firework fingerprint)?
 - Where to read it: diwali/data/trend_cityyear.csv (the confounder-adjusted Diwali effect per city and year) and the ban table from OW-045.
@@ -786,6 +845,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-049: G4: how much monitor siting moves the city number
 
 - Kind: model build
+- Adds: experiments
 - Size: bigger
 - Question: Do roadside CAAQMS stations show different levels and a muted Diwali response against background sites, using station coordinates and OpenStreetMap road geometry?
 - Where to read it: CAG audit of Delhi CAAQMS (2021, Ch. 2); station coordinates; OpenStreetMap roads; diwali/ station series.
@@ -799,6 +859,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-050: G5: the diurnal PM2.5 distribution over the full decade
 
 - Kind: model build
+- Adds: experiments
 - Size: bigger
 - Question: What does the hour-by-hour PM2.5 distribution look like for the ten cities over the full decade, and how much do daily means understate peaky exposure by city?
 - Where to read it: diwali/data/hourly.parquet (rebuild with extract.py); diwali/tempo.py already computes it for the festival window.
@@ -812,6 +873,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-051: G6: the multi-pollutant source fingerprint beyond Diwali
 
 - Kind: model build
+- Adds: experiments
 - Size: bigger
 - Question: Do the SO2, NO2, CO and PM2.5 ratios at CAAQMS stations identify fires, festivals and industrial episodes continuously, and where does secondary aerosol scramble them?
 - Where to read it: CAAQMS 15-minute data for six pollutants across about 500 stations; the Diwali SO2 result (rises 1.25-2.3x in 9 of 11 cities) is the test case.
@@ -825,6 +887,7 @@ Order: by the noise-robust count of curves whose top 5 changes when the inputs a
 ### OW-052: G7: what IHME changed in its exposure map between GBD rounds
 
 - Kind: desk lookup
+- Adds: checks
 - Size: bigger
 - Question: What changed between GBD 2019's population-weighted PM2.5 for India (90.9) and GBD 2023's (53.6 for 2019, 54.1 for 2023), state by state, and how many burden figures still quoted rest on the old map?
 - Where to read it: IHME GBD 2023 exposure file (place keys are numbers and the key was not among the downloaded files; see health/IHME_DOWNLOADS.md); GBD 2021 and 2023 methods appendices; Pandey et al. 2021 for the 2019 state values.

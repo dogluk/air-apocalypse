@@ -4,11 +4,12 @@
 Also the one place the file is checked: load() refuses unknown kinds or focus tags, dangling org ids,
 open-work ids that docs/open-work.json does not have, non-https links, and anything that looks like an
 email address (contact details belong in the CRM, never in this public repository).
-Reuses the rendered landing page's head, header and footer (build.sh renders that first).
 """
 import html, json, re, sys, tomllib
 from collections import Counter
 from pathlib import Path
+
+import shell
 
 KINDS = {  # kind -> section heading, in page order
     "funder": "Funders", "lab": "Labs and research groups", "org": "Organisations",
@@ -89,46 +90,21 @@ def render(root, out):
                             + "".join(card(e) for e in group) + "</ul>")
     used = sorted({f for e in entries for f in e["focus"]})
     chips = "".join(f'<button type="button" data-f="{f}">{f}</button>' for f in used)
-    intro = (f"<p>The labs, organisations, funders and people working on India's air that this project reads, "
-             f"builds on, or wants to learn from: {len(entries)} entries, {counts['person']} of them people. "
-             "Each says what they do that matters here and which <a href=\"/open-work/\">open-work</a> items they "
-             "could help close. Letters after a name say how well the entry is checked: <strong>O</strong> read "
-             "at source, <strong>S</strong> seen in a search result, <strong>R</strong> recalled and unchecked.</p>"
-             "<p>Public facts only. The list is kept in <a href=\"https://github.com/dogluk/air-apocalypse/blob/main/"
-             "network/network.toml\">network/network.toml</a>; corrections, additions and requests to be left off "
-             "are welcome as an issue or pull request.</p>")
+    legend = " · ".join(f"<strong>{k}</strong> {v}" for k, v in SEEN.items())
+    intro = (f'<p class="ow-lede">{len(entries)} labs, organisations, funders and people working on India\'s air; '
+             f'{counts["person"]} are people. {legend}. Public facts only: corrections and removals by '
+             '<a href="https://github.com/dogluk/air-apocalypse/issues">issue</a>, source in '
+             '<a href="https://github.com/dogluk/air-apocalypse/blob/main/network/network.toml">network.toml</a>.</p>')
     script = ("<script>(()=>{const b=[...document.querySelectorAll('.chips button')];let on=null;"
               "b.forEach(x=>x.addEventListener('click',()=>{on=on===x.dataset.f?null:x.dataset.f;"
               "b.forEach(y=>y.setAttribute('aria-pressed',y.dataset.f===on));"
               "document.querySelectorAll('.nw').forEach(li=>{li.hidden=on&&!li.dataset.focus.split(' ').includes(on)});"
               "document.querySelectorAll('.nw-list').forEach(ul=>{const h=ul.previousElementSibling;"
               "const n=ul.querySelectorAll('.nw:not([hidden])').length;h.hidden=n===0;h.querySelector('small').textContent=n})}))})();</script>")
-    style = ("<style>.nw-list{list-style:none;padding:0}.nw{margin:0 0 1.4rem}.nw p{margin:.15rem 0}"
-             ".nw-name{font-weight:600}.nw-meta{font-size:.9em;opacity:.8;overflow-wrap:anywhere}"
-             ".seen{font-size:.7em;margin-left:.5em;opacity:.6;border:1px solid currentColor;border-radius:3px;padding:0 .3em}"
-             ".tag{font-size:.75em;opacity:.7;margin-right:.6em}.tags{margin-top:.2rem}"
-             ".chips{display:flex;flex-wrap:wrap;gap:.35rem;margin:1rem 0 1.5rem}"
-             ".chips button{font:inherit;font-size:.8em;padding:.15rem .55rem;border:1px solid currentColor;"
-             "border-radius:999px;background:none;color:inherit;cursor:pointer;opacity:.75}"
-             ".chips button[aria-pressed=true]{opacity:1;font-weight:600}.post h2 small{font-size:.6em;opacity:.6}</style>")
-
-    landing = (out / "index.html").read_text()
-    head = re.search(r"<head>.*?</head>", landing, re.S).group(0)
-    head = re.sub(r"<title>.*?</title>", "", head)
-    head = re.sub(r'<link rel="canonical"[^>]*>|<meta property="og:(url|title|description)"[^>]*>|<meta name="description"[^>]*>'
-                  r'|<meta property="(twitter:)?title"[^>]*>|<script type="application/ld\+json">.*?</script>', "", head, flags=re.S)
-    head = head.replace("<head>", '<head>\n<title>Network | airhealth</title>\n<link rel="canonical" href="https://airhealth.dev/network/" />\n'
-        '<meta name="description" content="Labs, organisations, funders and people working on India\'s air, and what each could help the model with." />\n'
-        '<meta property="og:url" content="https://airhealth.dev/network/" /><meta property="og:title" content="Network | airhealth" />\n'
-        + style, 1)
-    header = re.search(r'<header class="site-header".*?</header>', landing, re.S).group(0)
-    footer = re.search(r'<footer class="site-footer".*?</footer>', landing, re.S).group(0)
-    page = (f'<!DOCTYPE html>\n<html lang="en">{head}<body>{header}\n<main class="page-content" aria-label="Content"><div class="wrapper">'
-            f'<article class="post"><header class="post-header"><h1 class="post-title">Network</h1></header>'
-            f'<div class="post-content">{intro}<div class="chips" aria-label="Filter by focus">{chips}</div>'
-            f'{"".join(sections)}</div></article></div></main>{footer}{script}</body></html>\n')
-    d = out / "network"; d.mkdir(parents=True, exist_ok=True)
-    (d / "index.html").write_text(page)
+    page = shell.wrap(shell.landing(out), slug="network", title="Network", script=script,
+                      description="Labs, organisations, funders and people working on India's air, and what each could help the model with.",
+                      body=f'{intro}<div class="chips" aria-label="Filter by focus">{chips}</div>{"".join(sections)}')
+    shell.write(out, "network", page)
     return len(entries)
 
 
