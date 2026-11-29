@@ -132,6 +132,18 @@ seen = "S"
 from = "lit/landscape.md B2; lit/reading.md §3"
 
 [[entry]]
+id = "pavitra-tool"
+kind = "lab"
+name = "PAVITRA (IIT Bombay with UC Berkeley, University of Washington and CSTEP)"
+where = "Mumbai, India"
+focus = ["modelling", "emissions", "source-apportionment", "policy"]
+does = "India's reduced-complexity air model: InMAP rebuilt from an Indian WRF-Chem run and driven by the SMoG-COALESCE 2019 inventory, so a sector's emissions in one district can be turned into PM2.5 everywhere in about an hour. Its district and sector runs for the Indo-Gangetic Plain are open on Zenodo; the tool and a dashboard are in beta with state pollution boards."
+links = { preprint = "https://chemrxiv.org/doi/abs/10.26434/chemrxiv.15008347/v1", airsheds = "https://www.nature.com/articles/s44407-026-00109-x", data = "https://doi.org/10.5281/zenodo.22755331", code = "https://github.com/INMAP-PAVITRA/InMAP-PAVITRA", inventory = "https://doi.org/10.5281/zenodo.18128277" }
+open_work = ["OW-025", "OW-026", "OW-027", "OW-015", "OW-044"]
+seen = "O"
+from = "lit/reading.md §5"
+
+[[entry]]
 id = "urbanemissions"
 kind = "lab"
 name = "UrbanEmissions.Info"
@@ -605,10 +617,54 @@ name = "Chandra Venkataraman"
 role = "Professor, Chemical Engineering, IIT Bombay"
 where = "Mumbai, India"
 focus = ["emissions", "modelling"]
-does = "Emission inventories and black carbon; IIT Bombay leads one of India's reduced-complexity source models (PAVITRA)."
+does = "Leads PAVITRA and the SMoG-COALESCE emission inventory; black carbon."
+org = "pavitra-tool"
+links = { preprint = "https://chemrxiv.org/doi/abs/10.26434/chemrxiv.15008347/v1" }
 open_work = ["OW-015", "OW-021"]
 seen = "O"
 from = "lit/landscape.md B5"
+
+[[entry]]
+id = "srinidhi-balasubramanian"
+kind = "person"
+name = "Srinidhi Balasubramanian"
+org = "pavitra-tool"
+role = "IIT Bombay; co-principal investigator, PAVITRA"
+where = "Mumbai, India"
+focus = ["modelling", "emissions"]
+does = "First author of the PAVITRA preprint: over 2,000 runs of sector contributions at national, state and city scale."
+links = { preprint = "https://chemrxiv.org/doi/abs/10.26434/chemrxiv.15008347/v1" }
+open_work = ["OW-025", "OW-015", "OW-044"]
+seen = "O"
+from = "lit/reading.md §5"
+
+[[entry]]
+id = "neeldip-barman"
+kind = "person"
+name = "Neeldip Barman"
+org = "pavitra-tool"
+role = "Centre for Climate Studies, IIT Bombay"
+where = "Mumbai, India"
+focus = ["modelling", "stubble"]
+does = "First author of the airshed paper whose district and sector runs for Punjab, Haryana, Delhi, UP, Bihar and West Bengal are open on Zenodo."
+links = { paper = "https://www.nature.com/articles/s44407-026-00109-x", data = "https://doi.org/10.5281/zenodo.22755331" }
+open_work = ["OW-025"]
+seen = "O"
+from = "lit/reading.md §5"
+
+[[entry]]
+id = "piyush-bhardwaj"
+kind = "person"
+name = "Piyush Bhardwaj"
+org = "cstep"
+role = "CSTEP; PAVITRA beta-testing contact"
+where = "Bengaluru, India"
+focus = ["modelling", "policy"]
+does = "CSTEP's lead on PAVITRA and the contact for beta access to the tool and dashboard."
+links = { project = "https://cstep.in/projects/pavitra-an-air-pollution-intervention-tool-for-india/" }
+open_work = ["OW-025", "OW-015"]
+seen = "O"
+from = "lit/reading.md §5"
 
 [[entry]]
 id = "sachin-ghude"

@@ -44,7 +44,7 @@
       "size": "bigger",
       "weakness": "receptor_fallback",
       "question": "What is the change in each receiving district's PM2.5 when Punjab and Haryana crop fires are removed (Lan et al. 2022's forward runs, or a tagged GEOS-Chem or WRF-Chem run), instead of McDuffie's all-origins crop-burning field that is about 14 times smaller than Lan's national figure and reaches Bengaluru?",
-      "read_at": "Lan et al. 2022, Nat Commun 13:6537: ask the authors for the 23 forward-run difference fields (0.5 x 0.625 degrees); Kulkarni et al. 2020, ES&T 54: 4790 (paywalled) for a tagged run. All twelve Supplementary files give source-state tables only.",
+      "read_at": "Lan et al. 2022, Nat Commun 13:6537: ask the authors for the 23 forward-run difference fields (0.5 x 0.625 degrees); Kulkarni et al. 2020, ES&T 54: 4790 (paywalled) for a tagged run. All twelve Supplementary files give source-state tables only. A third route, open (CC BY 4.0): Barman et al. 2026, npj Clean Air, data at doi 10.5281/zenodo.22755331: InMAP-PAVITRA full-grid PM2.5 fields for the Agriculture sector group (codes AMM, ATP, AWB; confirm in the paper which is residue burning) of Region 1 (Punjab) and Region 2 (Haryana, Delhi, Uttar Pradesh), annual average, 2019 emissions.",
       "lands_in": [
         "health/data/receptor_stubble.csv",
         "health/scripts/build_receptor.py"

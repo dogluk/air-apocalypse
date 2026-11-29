@@ -95,6 +95,31 @@ space with a randomised trial behind it.
 
 - **[What Is Polluting Delhi's Air? A Review from 1990 to 2022](https://www.mdpi.com/2071-1050/15/5/4209)** —
   Guttikunda et al. The standard reference; read before trusting any single apportionment.
+- **★ [PAVITRA: spatially differentiated mitigation strategies for India](https://chemrxiv.org/doi/abs/10.26434/chemrxiv.15008347/v1)** —
+  Balasubramanian, Rojas-Mendoza et al., preprint, Sep 2026 (IIT Bombay, UC Berkeley,
+  University of Washington, CSTEP; Open Philanthropy funded). The emissions-to-concentration
+  step this project lacks: InMAP rebuilt for India from a 27 km WRF-Chem run, on 47,179
+  cells of 1–64 km, driven by the SMoG-COALESCE 2019 inventory. One run takes about 20
+  CPU-hours against ~125,000 for WRF-Chem, so they ran over 2,000: every sector, for every
+  region and state. Against 200 monitors: bias 2.6%, **r = 0.57**. Their own limits: annual
+  averages only (no seasons), sulphate and ammonium too high, black carbon and primary
+  organics too low, and city results miss construction dust and trash burning. Best used,
+  they say, to rank sectors, not to size real-world effects. Does not cost measures.
+  - **[Airsheds for the Indo-Gangetic Plain](https://www.nature.com/articles/s44407-026-00109-x)** —
+    Barman et al., npj Clean Air, Nov 2026. About 2,500 runs by district and sector for
+    four regions above 75 µg/m³. **The outputs are open, CC BY 4.0:**
+    [Zenodo 22755331](https://doi.org/10.5281/zenodo.22755331) holds the full-grid PM2.5
+    field from each of 82 source districts (Punjab 13, Haryana 10, Delhi 7, UP 18, Bihar 18,
+    Jharkhand 2, West Bengal 14) and from each of 20 sector groups per region. Archive
+    listed and its readme read 2026-11-29; the fields themselves not yet opened.
+  - **Inventory:** [SMoG-COALESCE, base year 2019, 5 km](https://doi.org/10.5281/zenodo.18128277),
+    CC BY 4.0, from the NCAP-COALESCE consortium. A public national inventory newer than
+    2015 does now exist.
+  - **Code:** [InMAP-PAVITRA](https://github.com/INMAP-PAVITRA/InMAP-PAVITRA) is InMAP's Go
+    source (GPL-3.0) with an India configuration. The India input file is not in the
+    repository; data is by request, and a disclaimer limits the tool to registered beta
+    users and forbids redistribution. A dashboard and a source-receptor matrix
+    (ISRM-PAVITRA) have been shown to state boards (Rajasthan, Sep 2026).
 - **[Beyond the burn: Delhi's winter smog intensifies even after stubble fires fade](https://www.cseindia.org/beyond-the-burn-delhi-s-winter-smog-intensifies-even-after-stubble-fires-fade-12982)** —
   CSE. Local sources only ~35% of Delhi's PM2.5 in Dec 2025; the airshed is the unit, not the city.
 - **[Is Ex-situ Crop Residue Management a Scalable Solution to Stubble Burning?](https://www.ceew.in/publications/ex-situ-crop-residue-management-scalable-solution-for-paddy-stubble-burning)** —
