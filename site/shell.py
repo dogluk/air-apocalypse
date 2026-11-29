@@ -1,6 +1,6 @@
 """The landing page's head, header and footer around another page's body (stdlib only).
 
-Every page that is not the landing (open work, network, team) is written by wrap(), so the nav, the
+Every page that is not the landing (open work, network) is written by wrap(), so the nav, the
 fonts, the theme switch and the footer exist once, in site/src/layout.html. Styles for these pages
 are in site/src/airhealth.css.
 """

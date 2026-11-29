@@ -402,7 +402,7 @@ img { border-radius: 3px; }
   .af-day .af-end { width: 3.9rem; font-size: .72rem; }
 }
 
-/* ---- open work, network, team (site/open_work_page.py, network_page.py, team_page.py) ---- */
+/* ---- open work, network (site/open_work_page.py, network_page.py) ---- */
 .ow-lede { color: var(--muted); font-size: .95rem; max-width: 62ch; }
 .post-content h2 small { font-family: var(--text); font-size: .55em; font-weight: 400; color: var(--muted); margin-left: .3em; }
 .chips { display: flex; flex-wrap: wrap; gap: .35rem; margin: 1rem 0 1.5rem; }
@@ -436,13 +436,10 @@ img { border-radius: 3px; }
   .ow-body dd { margin-bottom: .5rem; }
 }
 
-.nw-list, .team { list-style: none; padding: 0; margin-left: 0; }
+.nw-list { list-style: none; padding: 0; margin-left: 0; }
 .nw { margin: 0 0 1.4rem; }
 .nw p { margin: .15rem 0; }
 .nw-name { font-weight: 600; }
 .nw-meta { font-size: .9em; color: var(--muted); overflow-wrap: anywhere; }
 .nw .seen { font-size: .7em; font-weight: 400; margin-left: .5em; color: var(--muted); border: 1px solid var(--line); border-radius: 3px; padding: 0 .3em; }
 .nw .tag { font-size: .75em; color: var(--muted); margin-right: .6em; }
-.team li { margin: 0 0 1rem; }
-.team a { font-weight: 600; }
-.team span { display: block; color: var(--muted); font-size: .92rem; }

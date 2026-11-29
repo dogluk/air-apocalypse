@@ -14,7 +14,6 @@ figures from `site/figures.py`.
 | `/cities/`, `/cities/<slug>/` | `cities/index.html`, `cities/<slug>/index.html` (`python -m citypage.build --all`) |
 | `/open-work/` | `docs/open-work.json`, rendered by `site/open_work_page.py` on every build: one group per `adds`, each item a toggle |
 | `/network/` | `network/network.toml`, checked and rendered by `site/network_page.py` on every build |
-| `/team/` | `site/src/team.html`, wrapped by `site/team_page.py` |
 | `/data/` | `health/out/site/` (`python health/scripts/export_site_data.py`) |
 
 ```
@@ -23,7 +22,7 @@ bash site/deploy.sh    # build, then deploy to airhealth.dev (needs a Cloudflare
 .venv/bin/python -m pytest site/tests -q
 ```
 
-Open work, network and team share the landing page's head, header and footer through `site/shell.py`; their
+Open work and network share the landing page's head, header and footer through `site/shell.py`; their
 styles are in `airhealth.css`.
 
 `site/dist/` is generated and git-ignored. A fresh clone builds the whole site with no model run: the
